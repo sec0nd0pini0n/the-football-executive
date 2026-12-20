@@ -15,7 +15,7 @@ Each phase ends with a check, not a date.
 
 The study is done (20 December 2026). Phase 1 is in progress; nothing after it has started. Tasks are in the [milestones](https://github.com/sec0nd0pini0n/the-football-executive/milestones).
 
-## Paid expansion with Second Opinion
+## Premium integration with Second Opinion
 Its own line of work, [described here](SECOND_OPINION.md). It starts only after the Player Dossier of phase 2 stands, and the phases above don't wait for it.
 
 ## Smallest proof of concept
