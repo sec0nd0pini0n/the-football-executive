@@ -8,3 +8,4 @@
 - 2026-12-20: automatic checks of the logic on GitHub and a public development board.
 - 2026-12-20: concept of the emblem added.
 - 2026-12-20: six concept pictures of the Player Dossier added. They are not screenshots.
+- 2026-12-20: Discussions opened for questions and ideas.

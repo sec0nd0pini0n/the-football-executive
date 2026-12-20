@@ -1,12 +1,12 @@
 # Contributing
 
-The project is in its study phase and not open for outside code yet. Ideas and corrections are welcome as issues.
+The project is in its study phase and not open for outside code yet. Ideas and corrections are welcome.
 
 ## Who decides
 sec0nd0pini0n (second 0pini0n), the project owner, decides what is accepted, merged and released. Roles are in [CREDITS.md](CREDITS.md).
 
-## Reporting something
-Choose a form under [Issues](https://github.com/sec0nd0pini0n/the-football-executive/issues/new/choose). Security problems go through [SECURITY.md](SECURITY.md). Remove your name and folder paths from logs and pictures first.
+## Asking or reporting something
+Questions and open ideas go in [Discussions](https://github.com/sec0nd0pini0n/the-football-executive/discussions). For a fault or one clear request, choose a form under [Issues](https://github.com/sec0nd0pini0n/the-football-executive/issues/new/choose). Security problems go through [SECURITY.md](SECURITY.md). Remove your name and folder paths from logs and pictures first.
 
 ## Branches
 - `main` always builds and is never force-pushed. Changes reach it by pull request.
