@@ -7,3 +7,4 @@
 - 2026-12-20: development hub set up: project page, forms, rules for security and releases, folders for stable code and skin, new order of the roadmap.
 - 2026-12-20: automatic checks of the logic on GitHub and a public development board.
 - 2026-12-20: concept of the emblem added.
+- 2026-12-20: six concept pictures of the Player Dossier added. They are not screenshots.

@@ -29,6 +29,11 @@
 
 Details are in the [plan for the three flagship screens](docs/FLAGSHIP_SCREENS_PLAN.md).
 
+### Concept
+<p align="center"><img src="assets/concepts/player-dossier-concept-5.png" alt="Concept picture of the Player Dossier, not a screenshot" width="85%"><br><sub><b>Concept picture made with AI, not a screenshot.</b> Nothing of this exists in the game yet, and the figures are invented. Names, likenesses and crests belong to their owners, who are not connected to this project.</sub></p>
+
+[All six concept pictures](docs/CONCEPTS.md)
+
 ## How it works
 ```mermaid
 flowchart LR
@@ -96,6 +101,6 @@ If you would like to support the work: **[ko-fi.com/sec0nd0pini0n](https://ko-fi
 **sec0nd0pini0n** (second 0pini0n) is the founder and project owner. Two AI tools help: Claude (Anthropic) as development assistant and ChatGPT (OpenAI) as technical and product advisor. More in [CREDITS.md](CREDITS.md).
 
 ## Not official
-A fan project, not connected to or endorsed by Sports Interactive or SEGA. Football Manager and its trademarks belong to their owners. This repository contains no game files, no facepacks and no club logos.
+A fan project, not connected to or endorsed by Sports Interactive or SEGA. Football Manager and its trademarks belong to their owners. This repository contains no game files and no facepacks. The only third-party crests are in the marked [concept pictures](docs/CONCEPTS.md); they will not be part of any release.
 
 All rights reserved for now, see [LICENSE](LICENSE).
