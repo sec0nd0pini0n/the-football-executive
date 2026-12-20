@@ -5,3 +5,4 @@
 - 2026-12-20: experiment for the player page built.
 - 2026-12-20: first run in the game on a Mac. A view of ours works inside FM's player page with FM's own portrait. The name is still shown wrongly.
 - 2026-12-20: development hub set up: project page, forms, rules for security and releases, folders for stable code and skin, new order of the roadmap.
+- 2026-12-20: automatic checks of the logic on GitHub and a public development board.
