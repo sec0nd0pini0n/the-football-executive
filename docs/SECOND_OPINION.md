@@ -13,7 +13,10 @@
 | **The Football Executive** | A new interface for Football Manager 27 | Early development |
 | **[Second Opinion](https://github.com/sec0nd0pini0n/second-opinion)** | Advice on transfers, contracts and loans, in a window inside FM27 | Available as a beta, with a Free and a Paid version |
 
-Both are made by sec0nd0pini0n. Second Opinion goes on as its own product, with its own window. You don't need TFE to use it.
+Both are made by sec0nd0pini0n.
+
+### Second Opinion stays
+The expansion is an addition, **not a replacement**. Second Opinion Free and Paid go on as they are: same window, same settings and history, same download pages, own versions and update notice. It keeps getting fixes and support for new FM versions, and it never needs TFE.
 
 ## Why
 A transfer decision takes two things: the facts about a player, and a view on them. Today they sit in different places. The aim is one page where you read the player on the left and the advice on the right, and never have to search for either.
@@ -33,6 +36,11 @@ Two rules stay as they are in Second Opinion:
 Planned: the advice pane can be folded away or made wider, each side scrolls on its own, and on a small screen the two become tabs. Both sides always show the same player.
 
 It will not be Second Opinion's window placed on top. The advice becomes part of TFE's own pages, in TFE's design.
+
+## The Recruitment Centre
+<p align="center"><img src="../assets/concepts/recruitment-concept.svg" alt="Concept drawing of the Recruitment Centre: a list of targets on the left, the advice for the chosen player on the right" width="100%"><br><sub><b>Concept drawing, not a screenshot.</b> Every value is made up.</sub></p>
+
+Your targets in one list, each with its verdict and how sure it is. The chosen player's advice stands beside it, in the same form as on the Duo page. A player too little scouted says "not known", not a guess.
 
 ## What is planned
 All of this belongs to the **paid expansion**.

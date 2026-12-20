@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="Concept drawing of the Recruitment Centre: list of targets on the left, Second Opinion advice on the right">
+<rect x="0" y="0" width="1600" height="900" fill="#111512"/>
+<rect x="1120" y="0" width="480" height="862" fill="#202820"/>
+<path d="M1120 0L1120 862" stroke="#B49A65" stroke-width="2"/>
+<text x="48" y="76" font-family="Georgia, 'Times New Roman', serif" font-size="44" fill="#EEECE5" text-anchor="start">Recruitment</text>
+<text x="48" y="128" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#EEECE5" text-anchor="start">Shortlist</text>
+<text x="128" y="128" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#92958E" text-anchor="start">12</text>
+<text x="213" y="128" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#92958E" text-anchor="start">Alternatives</text>
+<text x="317" y="128" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#92958E" text-anchor="start">5</text>
+<text x="378" y="128" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#92958E" text-anchor="start">Search</text>
+<text x="444" y="128" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#92958E" text-anchor="start">236</text>
+<text x="543" y="128" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#92958E" text-anchor="start">Compare</text>
+<text x="625" y="128" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#92958E" text-anchor="start">2</text>
+<path d="M48 142L124 142" stroke="#B49A65" stroke-width="2"/>
+<path d="M48 143L1080 143" stroke="#29382E" stroke-width="1"/>
+<text x="48" y="184" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#EEECE5" text-anchor="start">Midfielder, centre</text>
+<text x="230" y="184" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#EEECE5" text-anchor="start">Up to 25 years</text>
+<text x="390" y="184" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#EEECE5" text-anchor="start">Inside my budget</text>
+<text x="564" y="184" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#EEECE5" text-anchor="start">All leagues I can reach</text>
+<text x="1080" y="184" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#B49A65" text-anchor="end">Change filters</text>
+<path d="M48 206L1080 206" stroke="#29382E" stroke-width="1"/>
+<text x="48" y="236" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#92958E" text-anchor="start">Player</text>
+<text x="420" y="236" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#92958E" text-anchor="end">Age</text>
+<text x="540" y="236" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#92958E" text-anchor="end">Ability</text>
+<text x="650" y="236" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#92958E" text-anchor="end">Potential</text>
+<text x="700" y="236" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#92958E" text-anchor="start">Verdict</text>
+<text x="960" y="236" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#92958E" text-anchor="end">Value</text>
+<text x="1080" y="236" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#92958E" text-anchor="end">My maximum</text>
+<path d="M48 250L1080 250" stroke="#29382E" stroke-width="1"/>
+<rect x="48" y="251" width="1032" height="60" fill="#29382E"/>
+<rect x="48" y="251" width="4" height="60" fill="#B49A65"/>
+<rect x="62" y="259" width="36" height="44" fill="#202820"/>
+<circle cx="80.0" cy="276" r="7" fill="#29382E"/><path d="M66 303C67 290 72 286 80.0 286S93 290 94 303Z" fill="#29382E"/>
+<text x="114" y="278" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#EEECE5" text-anchor="start">Player A</text>
+<text x="114" y="299" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#D8D0BD" text-anchor="start">First club</text>
+<text x="420" y="288" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#EEECE5" text-anchor="end">19</text>
+<text x="540" y="288" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#EEECE5" text-anchor="end">149</text>
+<text x="650" y="288" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#EEECE5" text-anchor="end">178</text>
+<text x="960" y="288" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#EEECE5" text-anchor="end">82M to 98M</text>
+<text x="1080" y="288" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#EEECE5" text-anchor="end">110M</text>
+<rect x="700" y="266" width="4" height="14" fill="#7EAA83"/>
+<text x="714" y="278" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#EEECE5" text-anchor="start">Excellent</text>
+<text x="714" y="299" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#D8D0BD" text-anchor="start">Reliable</text>
+<path d="M48 312L1080 312" stroke="#29382E" stroke-width="1"/>
+<rect x="62" y="321" width="36" height="44" fill="#202820"/>
+<circle cx="80.0" cy="338" r="7" fill="#29382E"/><path d="M66 365C67 352 72 348 80.0 348S93 352 94 365Z" fill="#29382E"/>
+<text x="114" y="340" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#EEECE5" text-anchor="start">Player B</text>
+<text x="114" y="361" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#92958E" text-anchor="start">Second club</text>
+<text x="420" y="350" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#EEECE5" text-anchor="end">21</text>
+<text x="540" y="350" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#EEECE5" text-anchor="end">143</text>
+<text x="650" y="350" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#EEECE5" text-anchor="end">170</text>
+<text x="960" y="350" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#EEECE5" text-anchor="end">55M to 68M</text>
+<text x="1080" y="350" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#EEECE5" text-anchor="end">75M</text>
+<rect x="700" y="328" width="4" height="14" fill="#7EAA83"/>
+<text x="714" y="340" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#EEECE5" text-anchor="start">Good</text>
+<text x="714" y="361" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#92958E" text-anchor="start">Reliable</text>
+<path d="M48 374L1080 374" stroke="#29382E" stroke-width="1"/>
+<rect x="62" y="383" width="36" height="44" fill="#202820"/>
+<circle cx="80.0" cy="400" r="7" fill="#29382E"/><path d="M66 427C67 414 72 410 80.0 410S93 414 94 427Z" fill="#29382E"/>
+<text x="114" y="402" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#EEECE5" text-anchor="start">Player C</text>
+<text x="114" y="423" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#92958E" text-anchor="start">Third club</text>
+<text x="420" y="412" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#EEECE5" text-anchor="end">25</text>
+<text x="540" y="412" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#EEECE5" text-anchor="end">140</text>
+<text x="650" y="412" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#EEECE5" text-anchor="end">146</text>
+<text x="960" y="412" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#EEECE5" text-anchor="end">42M to 52M</text>
+<text x="1080" y="412" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#EEECE5" text-anchor="end">60M</text>
+<rect x="700" y="390" width="4" height="14" fill="#7EAA83"/>
+<text x="714" y="402" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#EEECE5" text-anchor="start">Good</text>
+<text x="714" y="423" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#92958E" text-anchor="start">Fairly reliable</text>
+<path d="M48 436L1080 436" stroke="#29382E" stroke-width="1"/>
+<rect x="62" y="445" width="36" height="44" fill="#202820"/>
+<circle cx="80.0" cy="462" r="7" fill="#29382E"/><path d="M66 489C67 476 72 472 80.0 472S93 476 94 489Z" fill="#29382E"/>
+<text x="114" y="464" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#EEECE5" text-anchor="start">Player D</text>
+<text x="114" y="485" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#92958E" text-anchor="start">Fourth club</text>
+<text x="420" y="474" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#EEECE5" text-anchor="end">19</text>
+<text x="540" y="474" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#EEECE5" text-anchor="end">131</text>
+<text x="650" y="474" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#EEECE5" text-anchor="end">160</text>
+<text x="960" y="474" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#EEECE5" text-anchor="end">32M to 40M</text>
+<text x="1080" y="474" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#EEECE5" text-anchor="end">48M</text>
+<rect x="700" y="452" width="4" height="14" fill="#C6A46C"/>
+<text x="714" y="464" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#EEECE5" text-anchor="start">Doubtful</text>
+<text x="714" y="485" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#92958E" text-anchor="start">Not fully scouted</text>
+<path d="M48 498L1080 498" stroke="#29382E" stroke-width="1"/>
+<rect x="62" y="507" width="36" height="44" fill="#202820"/>
+<circle cx="80.0" cy="524" r="7" fill="#29382E"/><path d="M66 551C67 538 72 534 80.0 534S93 538 94 551Z" fill="#29382E"/>
+<text x="114" y="526" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#EEECE5" text-anchor="start">Player E</text>
+<text x="114" y="547" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#92958E" text-anchor="start">Fifth club</text>
+<text x="420" y="536" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#EEECE5" text-anchor="end">20</text>
+<text x="540" y="536" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#92958E" text-anchor="end">-</text>
+<text x="650" y="536" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#92958E" text-anchor="end">-</text>
+<text x="960" y="536" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#EEECE5" text-anchor="end">46M to 58M</text>
+<text x="1080" y="536" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#92958E" text-anchor="end">-</text>
+<rect x="700" y="514" width="4" height="14" fill="#92958E"/>
+<text x="714" y="526" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#EEECE5" text-anchor="start">Not known</text>
+<text x="714" y="547" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#92958E" text-anchor="start">Too little scouted</text>
+<path d="M48 560L1080 560" stroke="#29382E" stroke-width="1"/>
+<rect x="62" y="569" width="36" height="44" fill="#202820"/>
+<circle cx="80.0" cy="586" r="7" fill="#29382E"/><path d="M66 613C67 600 72 596 80.0 596S93 600 94 613Z" fill="#29382E"/>
+<text x="114" y="588" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#EEECE5" text-anchor="start">Player F</text>
+<text x="114" y="609" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#92958E" text-anchor="start">Sixth club</text>
+<text x="420" y="598" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#EEECE5" text-anchor="end">23</text>
+<text x="540" y="598" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#EEECE5" text-anchor="end">128</text>
+<text x="650" y="598" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#EEECE5" text-anchor="end">133</text>
+<text x="960" y="598" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#EEECE5" text-anchor="end">28M to 35M</text>
+<text x="1080" y="598" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#92958E" text-anchor="end">-</text>
+<rect x="700" y="576" width="4" height="14" fill="#C87970"/>
+<text x="714" y="588" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#EEECE5" text-anchor="start">Avoid</text>
+<text x="714" y="609" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#92958E" text-anchor="start">Reliable</text>
+<path d="M48 622L1080 622" stroke="#29382E" stroke-width="1"/>
+<text x="48" y="672" font-family="Georgia, 'Times New Roman', serif" font-size="26" fill="#D8D0BD" text-anchor="start">Compare</text>
+<text x="1080" y="672" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#B49A65" text-anchor="end">Open the full comparison</text>
+<text x="48" y="708" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#92958E" text-anchor="start"></text>
+<text x="440" y="708" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#92958E" text-anchor="end">Player A</text>
+<text x="660" y="708" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#92958E" text-anchor="end">Player B</text>
+<text x="1080" y="708" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#92958E" text-anchor="end">Difference</text>
+<path d="M48 718L1080 718" stroke="#29382E" stroke-width="1"/>
+<text x="48" y="739" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#92958E" text-anchor="start">Ability</text>
+<text x="440" y="739" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#EEECE5" text-anchor="end">149</text>
+<text x="660" y="739" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#EEECE5" text-anchor="end">143</text>
+<text x="1080" y="739" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#7EAA83" text-anchor="end">6 higher</text>
+<path d="M48 749L1080 749" stroke="#29382E" stroke-width="1"/>
+<text x="48" y="770" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#92958E" text-anchor="start">Potential</text>
+<text x="440" y="770" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#EEECE5" text-anchor="end">178</text>
+<text x="660" y="770" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#EEECE5" text-anchor="end">170</text>
+<text x="1080" y="770" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#7EAA83" text-anchor="end">8 higher</text>
+<path d="M48 780L1080 780" stroke="#29382E" stroke-width="1"/>
+<text x="48" y="801" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#92958E" text-anchor="start">Wage</text>
+<text x="440" y="801" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#EEECE5" text-anchor="end">275K</text>
+<text x="660" y="801" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#EEECE5" text-anchor="end">190K</text>
+<text x="1080" y="801" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#C87970" text-anchor="end">85K more</text>
+<path d="M48 811L1080 811" stroke="#29382E" stroke-width="1"/>
+<text x="48" y="832" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#92958E" text-anchor="start">Verdict</text>
+<text x="440" y="832" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#EEECE5" text-anchor="end">Excellent</text>
+<text x="660" y="832" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#EEECE5" text-anchor="end">Good</text>
+<text x="1080" y="832" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#7EAA83" text-anchor="end"></text>
+<text x="1160" y="72" font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#D8D0BD" text-anchor="start">Second Opinion</text>
+<text x="1560" y="72" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#92958E" text-anchor="end">Player A</text>
+<path d="M1160 92L1560 92" stroke="#29382E" stroke-width="1"/>
+<rect x="1160" y="116" width="110" height="136" fill="#202820"/>
+<circle cx="1215.0" cy="169" r="23" fill="#29382E"/><path d="M1173 252C1175 211 1192 200 1215.0 200S1255 211 1257 252Z" fill="#29382E"/>
+<text x="1294" y="150" font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#EEECE5" text-anchor="start">Player A</text>
+<text x="1294" y="182" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#D8D0BD" text-anchor="start">19 years, midfielder</text>
+<text x="1294" y="208" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#92958E" text-anchor="start">First club</text>
+<text x="1294" y="244" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#B49A65" text-anchor="start">Open the dossier</text>
+<text x="1160" y="296" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#92958E" text-anchor="start">Verdict</text>
+<text x="1160" y="342" font-family="Georgia, 'Times New Roman', serif" font-size="44" fill="#EEECE5" text-anchor="start">Excellent</text>
+<rect x="1160" y="358" width="400" height="4" fill="#7EAA83"/>
+<text x="1160" y="390" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#92958E" text-anchor="start">Reliable: fully scouted</text>
+<text x="1160" y="438" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#92958E" text-anchor="start">Open with</text>
+<text x="1370" y="438" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#92958E" text-anchor="start">My maximum</text>
+<text x="1160" y="482" font-family="Georgia, 'Times New Roman', serif" font-size="42" fill="#EEECE5" text-anchor="start">85M</text>
+<text x="1370" y="482" font-family="Georgia, 'Times New Roman', serif" font-size="42" fill="#EEECE5" text-anchor="start">110M</text>
+<path d="M1160 508L1560 508" stroke="#29382E" stroke-width="1"/>
+<text x="1160" y="542" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#92958E" text-anchor="start">Will he come?</text>
+<text x="1560" y="542" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#EEECE5" text-anchor="end">Probably yes</text>
+<text x="1160" y="576" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#92958E" text-anchor="start">Role in my squad</text>
+<text x="1560" y="576" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#EEECE5" text-anchor="end">Starter</text>
+<text x="1160" y="610" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#92958E" text-anchor="start">Development</text>
+<text x="1560" y="610" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#EEECE5" text-anchor="end">Trend: improving</text>
+<text x="1160" y="644" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#92958E" text-anchor="start">Contract until</text>
+<text x="1560" y="644" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#EEECE5" text-anchor="end">June 2029</text>
+<path d="M1160 664L1560 664" stroke="#29382E" stroke-width="1"/>
+<text x="1160" y="700" font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#D8D0BD" text-anchor="start">Why</text>
+<rect x="1160" y="723" width="4" height="14" fill="#7EAA83"/>
+<text x="1178" y="734" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#EEECE5" text-anchor="start">Better than my second choice today</text>
+<rect x="1160" y="754" width="4" height="14" fill="#7EAA83"/>
+<text x="1178" y="765" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#EEECE5" text-anchor="start">Room to grow at his age</text>
+<rect x="1160" y="785" width="4" height="14" fill="#C6A46C"/>
+<text x="1178" y="796" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#EEECE5" text-anchor="start">Three bigger clubs want him</text>
+<rect x="1160" y="816" width="4" height="14" fill="#C87970"/>
+<text x="1178" y="827" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#EEECE5" text-anchor="start">Wage above my highest</text>
+<rect x="0" y="862" width="1600" height="38" fill="#0C0F0D"/>
+<text x="800" y="887" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#D8D0BD" text-anchor="middle">Concept drawing, not a screenshot. Nothing here exists in the game yet, and every value is made up.</text>
+</svg>
