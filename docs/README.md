@@ -6,6 +6,11 @@
 | [Roadmap](DEVELOPMENT_ROADMAP.md) | The eight phases |
 | [Folders and stages of code](REPOSITORY_STRUCTURE.md) | Where things belong |
 
+| Products | |
+|---|---|
+| [Second Opinion × TFE](SECOND_OPINION.md) | The planned paid expansion |
+| [Update notices](UPDATE_NOTICES.md) | How TFE will tell you about a new version |
+
 | Design | |
 |---|---|
 | [Design system](DESIGN_SYSTEM.md) | Colours, type, spacing, components |

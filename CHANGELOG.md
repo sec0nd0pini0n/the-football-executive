@@ -9,3 +9,4 @@
 - 2026-12-20: concept of the emblem added.
 - 2026-12-20: six concept pictures of the Player Dossier added. They are not screenshots.
 - 2026-12-20: Discussions opened for questions and ideas.
+- 2026-12-20: the collaboration with Second Opinion announced, a planned paid expansion. Design of the update notices written. Neither exists yet.

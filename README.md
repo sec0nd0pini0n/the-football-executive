@@ -34,6 +34,13 @@ Details are in the [plan for the three flagship screens](docs/FLAGSHIP_SCREENS_P
 
 [All six concept pictures](docs/CONCEPTS.md)
 
+## Second Opinion × The Football Executive
+<p align="center"><a href="docs/SECOND_OPINION.md"><img src="assets/concepts/duo-concept.svg" alt="Concept drawing: the player dossier on the left, Second Opinion's advice on the right" width="100%"></a><br><sub><b>Concept drawing, not a screenshot.</b> Every value is made up.</sub></p>
+
+The player on the left, the advice on the right. A planned **paid expansion** brings [Second Opinion](https://github.com/sec0nd0pini0n/second-opinion), the transfer, contract and loan adviser for FM27, into TFE's own pages: verdict, opening offer, your maximum, development, alternatives and more.
+
+It is not available yet, and TFE will work without it. **[Read about the collaboration](docs/SECOND_OPINION.md)**
+
 ## How it works
 ```mermaid
 flowchart LR
