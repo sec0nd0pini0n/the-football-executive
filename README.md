@@ -50,7 +50,7 @@ No game file is changed. Portraits are drawn by FM's own portrait part, so facep
 |---|---|
 | Technical study of FM 27 | Done |
 | Player page experiment, version 1 | Run once in the game, on a Mac |
-| Player page experiment, version 2 | Built, waiting for its test in the game |
+| Player page experiment, version 2 | Run once in the game, on a Mac |
 | Skin, components, finished screens | Not started |
 
 ### First result in the game
@@ -62,7 +62,7 @@ The experiment is a plain test view, not the design. On 20 December 2026, in FM 
 | Does the facepack portrait work? | **Yes,** for the player checked. It was too small |
 | Can we open FM's contract page, and go back? | **Yes,** for the right player, confirmed by the owner |
 | Did anything crash? | No |
-| What went wrong? | The name was shown as code, and one frame took about half a second. The cause of that is not known yet |
+| What went wrong? | The name was shown as code, and one frame took about half a second. Version 2 shows the name rightly and found the likely cause of the long frame: loading a font. That is not corrected yet |
 
 The full notes are with the [experiment](experiments/player-page/README.md).
 
