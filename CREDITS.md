@@ -1,7 +1,7 @@
 # Credits
 
 ## Project
-**sec0nd0pini0n** (second 0pini0n): Founder, Project Owner & Lead Developer. Directs the project, makes the decisions, tests in the game and approves every release.
+**sec0nd0pini0n** (second 0pini0n): Founder and Project Owner. Directs the project, makes the decisions, tests in the game and approves every release.
 
 ## AI assistance
 These are software tools, not people. They are not contributors, authors or owners, and have no say over the project.
@@ -9,7 +9,7 @@ These are software tools, not people. They are not contributors, authors or owne
 | Tool | Role | Used for |
 |---|---|---|
 | Claude (Anthropic) | AI Development Assistant | Technical study, code, tests and documents, at the owner's request |
-| ChatGPT (OpenAI) | AI Technical & Product Advisor | Advice on product, planning and testing, passed on by the owner |
+| ChatGPT (OpenAI) | AI Technical and Product Advisor | Advice on product, planning and testing, passed on by the owner |
 
 Naming them does not mean that Anthropic or OpenAI support or endorse this project.
 
