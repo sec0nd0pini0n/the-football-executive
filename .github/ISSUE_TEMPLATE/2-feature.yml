@@ -1,0 +1,33 @@
+name: "Feature request"
+description: "An idea for a screen or a function."
+labels: ["feature-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **There is no public version yet.** Please leave out your real name, email address and folder paths, and don't attach game files, save files or facepacks.
+  - type: textarea
+    id: problem
+    attributes:
+      label: "What is hard or missing in FM today?"
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: "What would you like instead?"
+    validations:
+      required: true
+  - type: input
+    id: screen
+    attributes:
+      label: "Which screen of FM is it about?"
+    validations:
+      required: false
+  - type: textarea
+    id: more
+    attributes:
+      label: "Anything else"
+      description: "Only pictures you made yourself or may share."
+    validations:
+      required: false

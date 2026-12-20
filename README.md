@@ -1,21 +1,97 @@
-# The Football Executive
+<p align="center"><img src="assets/branding/banner.svg" alt="The Football Executive: a new standard for Football Manager interfaces" width="100%"></p>
 
-An original interface redesign for Football Manager 2027: luxury editorial design meets a football club's executive office.
+<p align="center">
+  <img alt="Status: early development" src="https://img.shields.io/badge/status-early%20development-B49A65?labelColor=202820">
+  <img alt="Download: none yet" src="https://img.shields.io/badge/download-none%20yet-C87970?labelColor=202820">
+  <a href="docs/COMPATIBILITY_REPORT.md"><img alt="Tested on FM 27.2.1 for Mac, experiment only" src="https://img.shields.io/badge/experiment%20run%20on-FM%2027.2.1%20(Mac)-29382E?labelColor=202820"></a>
+  <a href="LICENSE"><img alt="All rights reserved" src="https://img.shields.io/badge/licence-all%20rights%20reserved-292D29?labelColor=202820"></a>
+</p>
 
-**Status: Phase 0, technical study. There is nothing to install yet.**
+**The Football Executive** is an original interface redesign for Football Manager 2027. It aims for the feeling of a football club's executive office: quiet, precise, and laid out like a fine magazine.
 
-## The idea
-Major screens are rebuilt with their own layouts, shared components and one design system, while the game's real functions keep working. Three flagship screens set the language: the Player Dossier, the Executive Report (club) and the First-Team Roster.
+> [!IMPORTANT]
+> The project is in **early development. There is nothing to download or install yet.** Everything below called "planned" does not exist today.
 
-## Where to start
-- [What is done and what is next](docs/IMPLEMENTATION_STATUS.md)
-- [What was found in the game](docs/TECHNICAL_RECONNAISSANCE.md)
-- [How it will be built](docs/SYSTEM_ARCHITECTURE.md)
-- [Plan for the three flagship screens](docs/FLAGSHIP_SCREENS_PLAN.md)
-- [Design system](docs/DESIGN_SYSTEM.md)
+## Vision
+- **An editorial layout.** Clear order, generous space, strong portraits, figures that line up.
+- **One design language** for every screen, with the same navigation and the same parts.
+- **The game stays whole.** FM's own functions, actions and data keep working.
+- **Honest data.** A value that FM does not give is shown as "not known", never guessed.
+- **Light on the computer.** Speed is measured at every step.
+
+## Planned screens
+| Screen | Idea |
+|---|---|
+| **Player Dossier** | A player's profile as a dossier: portrait, attributes, season, contract, development |
+| **First-Team Roster** | The squad by role, availability, contracts and statistics, with FM's own table inside |
+| **Executive Report** | The club at a glance: league, fixtures, finances, honours, facilities |
+
+Details are in the [plan for the three flagship screens](docs/FLAGSHIP_SCREENS_PLAN.md).
+
+## How it works
+```mermaid
+flowchart LR
+  FM["Football Manager 27"] --> Skin["Skin<br>colours, type, spacing<br>for the whole game"]
+  FM --> Plugin["BepInEx plugin, C#<br>new layouts for chosen screens"]
+  Skin --> UI["The Football Executive"]
+  Plugin --> UI
+  Plugin -. "if anything fails" .-> Back["FM's own page comes back"]
+```
+No game file is changed. Portraits are drawn by FM's own portrait part, so facepacks are meant to keep working. More in [system architecture](docs/SYSTEM_ARCHITECTURE.md).
+
+## Where the project stands
+| Part | State |
+|---|---|
+| Technical study of FM 27 | Done |
+| Player page experiment, version 1 | Run once in the game, on a Mac |
+| Player page experiment, version 2 | Built, waiting for its test in the game |
+| Skin, components, finished screens | Not started |
+
+### First result in the game
+The experiment is a plain test view, not the design. On 20 December 2026, in FM 27.2.1 on a Mac:
+
+| Question | Result |
+|---|---|
+| Can our own view live inside FM's player page? | **Yes.** Shown 11 times, and FM's page was given back 11 times without an error |
+| Does the facepack portrait work? | **Yes,** for the player checked. It was too small |
+| Can we open FM's contract page, and go back? | **Yes,** for the right player, confirmed by the owner |
+| Did anything crash? | No |
+| What went wrong? | The name was shown as code, and one frame took about half a second. The cause of that is not known yet |
+
+The full notes are with the [experiment](experiments/player-page/README.md).
+
+## Compatibility
+| | State |
+|---|---|
+| Mac with Apple Silicon, Steam | The experiment ran |
+| Windows, Steam | Planned, **not tested yet** |
+| Windows, Epic | Not known |
+| Mac with Intel, Game Pass | Not planned |
+
+## Roadmap
+1. **Technical proof of concept** (in progress)
+2. Player Dossier
+3. Squad management
+4. Club Executive Report
+5. Global interface redesign
+6. Competition, recruitment and tactical systems
+7. Performance and compatibility
+8. Public release
+
+Each phase ends with a check, not a date: see the [roadmap](docs/DEVELOPMENT_ROADMAP.md) and the [milestones](https://github.com/sec0nd0pini0n/the-football-executive/milestones).
+
+## Find your way
+[All documents](docs/README.md) · [Folders](docs/REPOSITORY_STRUCTURE.md) · [Design system](docs/DESIGN_SYSTEM.md) · [Changelog](CHANGELOG.md)
+
+## Take part
+Ideas, questions and knowledge about FM 27 are welcome as [issues](https://github.com/sec0nd0pini0n/the-football-executive/issues/new/choose). Outside code is not accepted yet. Please read [CONTRIBUTING.md](CONTRIBUTING.md) first, and [SECURITY.md](SECURITY.md) for anything that should not be public.
+
+If you would like to support the work: **[ko-fi.com/sec0nd0pini0n](https://ko-fi.com/sec0nd0pini0n)**
+
+## Who makes it
+**sec0nd0pini0n** (second 0pini0n) is the founder and project owner. Two AI tools help: Claude (Anthropic) as development assistant and ChatGPT (OpenAI) as technical and product advisor. More in [CREDITS.md](CREDITS.md).
 
 ## Not official
-A fan project, not connected to or endorsed by Sports Interactive or SEGA. Football Manager and its trademarks belong to their owners. This repository contains no game files, no facepacks and no logos.
+A fan project, not connected to or endorsed by Sports Interactive or SEGA. Football Manager and its trademarks belong to their owners. This repository contains no game files, no facepacks and no club logos.
 
-## Licence
 All rights reserved for now, see [LICENSE](LICENSE).

@@ -1,0 +1,65 @@
+name: "Bug report"
+description: "Something in this project does not work as described."
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **There is no public version yet.** Please leave out your real name, email address and folder paths, and don't attach game files, save files or facepacks.
+  - type: textarea
+    id: what
+    attributes:
+      label: "What happened?"
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "What did you expect?"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "How can it be repeated?"
+      description: "Step by step, starting from the main menu."
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: "Version or commit of The Football Executive"
+      placeholder: "A commit or branch name"
+    validations:
+      required: true
+  - type: input
+    id: fm
+    attributes:
+      label: "FM version"
+      placeholder: "27.2.1"
+    validations:
+      required: true
+  - type: dropdown
+    id: system
+    attributes:
+      label: "System"
+      options:
+        - "Windows, Steam"
+        - "Windows, Epic"
+        - "Mac with Apple Silicon"
+        - "Other"
+    validations:
+      required: true
+  - type: input
+    id: mods
+    attributes:
+      label: "Other mods, skins and facepacks in use"
+    validations:
+      required: false
+  - type: textarea
+    id: log
+    attributes:
+      label: "Lines from the log"
+      description: "Only the lines about the fault, without names or folder paths."
+    validations:
+      required: false
