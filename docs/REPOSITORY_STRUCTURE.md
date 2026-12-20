@@ -8,7 +8,7 @@
 | `assets/` | Original graphics and branding | README banner |
 | `docs/` | All documents | |
 | `tools/` | Check for files that must not be public | |
-| `.github/` | Forms, pull request text, dependency updates | |
+| `.github/` | Forms, pull request text, dependency updates, automatic checks | |
 
 Inside `src/` the parts are those of the [architecture](SYSTEM_ARCHITECTURE.md): `Core`, `GameIntegration`, `Services`, `Components`, `Screens`, `Performance`, and `Tests`. A folder is made when its first real file exists.
 
