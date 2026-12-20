@@ -7,3 +7,4 @@
 - 2026-12-20: the owner confirmed in the game that the contract page opens for the right player and that FM's way back works.
 - 2026-12-20: version 2 of the player page experiment built, not run in the game: name without code, large portrait, slow steps measured by name, opened pages checked.
 - 2026-12-20: development hub set up: project page, forms, rules for security and releases, folders for stable code and skin, new order of the roadmap.
+- 2026-12-20: automatic checks of the logic on GitHub and a public development board.

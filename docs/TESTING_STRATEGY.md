@@ -1,6 +1,6 @@
 # Testing strategy
 
-1. **Automatic tests (no game):** text and number formatting, sorting, layout maths, colour contrast, page recognition on sample names. Written before the code.
+1. **Automatic tests (no game):** text and number formatting, sorting, layout maths, colour contrast, page recognition on sample names. Written before the code. GitHub runs them on Linux and Windows for every pull request. It can't build the plugin, which needs files made from an installed game, so a green check never means "works in FM".
 2. **Startup check (in the game):** every type, page and property a screen needs is looked up once. Missing: the screen stays off and the log says why.
 3. **Test list by hand**, for each screen on Mac and Windows:
    - Values equal FM's own page for five players or clubs.
