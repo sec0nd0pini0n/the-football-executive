@@ -1,0 +1,32 @@
+# build
+bin/
+obj/
+*.user
+.vs/
+.idea/
+.vscode/
+TestResults/
+releases/*.zip
+
+# never in this repository: game files, graphics packs, saves, logs
+*.dll
+*.dylib
+*.so
+*.exe
+*.bundle
+*.assets
+*.fm
+*.log
+interop/
+BepInEx/
+facepacks/
+study-output/
+
+# secrets and local settings
+.env*
+*.pem
+*.key
+local.props
+
+.DS_Store
+Thumbs.db
