@@ -9,7 +9,8 @@
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
     <AssemblyName>TheFootballExecutive.PlayerPageTest</AssemblyName>
     <RootNamespace>TheFootballExecutive.PlayerPage</RootNamespace>
-    <Version>0.0.1</Version>
+    <Version>0.0.3</Version>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
     <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
     <GenerateDependencyFile>false</GenerateDependencyFile>
     <DebugType>none</DebugType>
