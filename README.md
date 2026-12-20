@@ -29,6 +29,11 @@
 
 Details are in the [plan for the three flagship screens](docs/FLAGSHIP_SCREENS_PLAN.md).
 
+### Concept
+<p align="center"><img src="assets/concepts/player-dossier-concept-5.png" alt="Concept picture of the Player Dossier, not a screenshot" width="85%"><br><sub><b>Concept picture made with AI, not a screenshot.</b> Nothing of this exists in the game yet, and the figures are invented. Names, likenesses and crests belong to their owners, who are not connected to this project.</sub></p>
+
+[All six concept pictures](docs/CONCEPTS.md)
+
 ## How it works
 ```mermaid
 flowchart LR
@@ -82,17 +87,20 @@ The full notes are with the [experiment](experiments/player-page/README.md).
 Each phase ends with a check, not a date: see the [roadmap](docs/DEVELOPMENT_ROADMAP.md) and the [milestones](https://github.com/sec0nd0pini0n/the-football-executive/milestones).
 
 ## Find your way
-[Development board](https://github.com/users/sec0nd0pini0n/projects/2) · [All documents](docs/README.md) · [Folders](docs/REPOSITORY_STRUCTURE.md) · [Design system](docs/DESIGN_SYSTEM.md) · [Changelog](CHANGELOG.md)
+[Development board](https://github.com/users/sec0nd0pini0n/projects/2) · [Discussions](https://github.com/sec0nd0pini0n/the-football-executive/discussions) · [All documents](docs/README.md) · [Folders](docs/REPOSITORY_STRUCTURE.md) · [Design system](docs/DESIGN_SYSTEM.md) · [Changelog](CHANGELOG.md)
 
 ## Take part
-Ideas, questions and knowledge about FM 27 are welcome as [issues](https://github.com/sec0nd0pini0n/the-football-executive/issues/new/choose). Outside code is not accepted yet. Please read [CONTRIBUTING.md](CONTRIBUTING.md) first, and [SECURITY.md](SECURITY.md) for anything that should not be public.
+Questions and open ideas are welcome in [Discussions](https://github.com/sec0nd0pini0n/the-football-executive/discussions); faults and clear requests as [issues](https://github.com/sec0nd0pini0n/the-football-executive/issues/new/choose). Outside code is not accepted yet. Please read [CONTRIBUTING.md](CONTRIBUTING.md) first, and [SECURITY.md](SECURITY.md) for anything that should not be public.
 
 If you would like to support the work: **[ko-fi.com/sec0nd0pini0n](https://ko-fi.com/sec0nd0pini0n)**
+
+## Emblem
+<p align="center"><img src="assets/branding/emblem-concept.png" alt="Concept of the emblem: a gold shield with the letters TFE, a football and laurel" width="380"><br><sub>Concept, not final</sub></p>
 
 ## Who makes it
 **sec0nd0pini0n** (second 0pini0n) is the founder and project owner. Two AI tools help: Claude (Anthropic) as development assistant and ChatGPT (OpenAI) as technical and product advisor. More in [CREDITS.md](CREDITS.md).
 
 ## Not official
-A fan project, not connected to or endorsed by Sports Interactive or SEGA. Football Manager and its trademarks belong to their owners. This repository contains no game files, no facepacks and no club logos.
+A fan project, not connected to or endorsed by Sports Interactive or SEGA. Football Manager and its trademarks belong to their owners. This repository contains no game files and no facepacks. The only third-party crests are in the marked [concept pictures](docs/CONCEPTS.md); they will not be part of any release.
 
 All rights reserved for now, see [LICENSE](LICENSE).
