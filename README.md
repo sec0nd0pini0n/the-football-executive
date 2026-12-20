@@ -14,6 +14,9 @@ Major screens are rebuilt with their own layouts, shared components and one desi
 - [Plan for the three flagship screens](docs/FLAGSHIP_SCREENS_PLAN.md)
 - [Design system](docs/DESIGN_SYSTEM.md)
 
+## Who makes it
+Created and led by **sec0nd0pini0n** (second 0pini0n), with help from AI tools. Roles are in [CREDITS.md](CREDITS.md); how to help is in [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## Not official
 A fan project, not connected to or endorsed by Sports Interactive or SEGA. Football Manager and its trademarks belong to their owners. This repository contains no game files, no facepacks and no logos.
 
