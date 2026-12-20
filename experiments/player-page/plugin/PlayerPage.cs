@@ -14,7 +14,7 @@ internal static class PlayerPage
     const string PageName = "PlayerReport", ContractName = "PlayerContractCard";
     /// <summary>FM's own number for its contract page (a reading page, not a negotiation).</summary>
     const string ContractPage = "c189a411fa71fde46b2950f12e96a2e8";
-    const float LookEvery = 0.5f, CheckEvery = 0.1f;
+    const float CheckEvery = 0.1f;
     const int MaxRetries = 10;
 
     static readonly Il2CppSystem.Collections.Generic.List<Panel> open = new();
@@ -27,6 +27,9 @@ internal static class PlayerPage
     static Bindings.Key shownKey;
     static int shownParts;
     static float now, next, nextRetry;
+    static readonly Following following = new();
+    static readonly Openings openings = new(), switches = new();
+    static double leftAt;      // when a player page was left with the view still on
     static int swaps, restores, retries;
     static ContinueManagerModule? busyFlags;
     static float nextFlags;
@@ -41,10 +44,10 @@ internal static class PlayerPage
     {
         now = Time.unscaledTime;   // a field, so that nothing is created in every frame
         view?.Tick(now);
-        if (view != null && page?.panel == null) { Leave("FM closed the page"); return; }   // every frame: FM reuses its pages
+        if (view != null && page?.panel == null) Leave("FM closed the page");   // every frame: FM reuses its pages
         Retry();
         if (now < next) return;
-        next = now + (view != null || (tripPlayer != null && !tripSeen) ? CheckEvery : LookEvery);
+        next = now + (view != null || (tripPlayer != null && !tripSeen) ? CheckEvery : following.Every(now));
 
         if (view != null) { Plugin.Steps.Do("check our page", Check); return; }
         if (tripPlayer != null) Plugin.Steps.Do("look for the contract page", FollowTrip);
@@ -57,8 +60,9 @@ internal static class PlayerPage
         var player = Given(key, "player");
         var (samePage, samePlayer, busy) = (key.Equals(shownKey), player != null && player.Equals(view!.Player), Busy());
         var whole = view!.Root.panel != null && page.hierarchy.childCount == shownParts;
-        if (!PageRule.MayStay(true, samePage, samePlayer, whole, busy))
-            Leave($"same page {samePage}, same player {samePlayer}, page as it was {whole}, FM processing {busy}");
+        if (PageRule.MayStay(true, samePage, samePlayer, whole, busy)) { following.Settled(); return; }
+        if (samePage && samePlayer && !busy) following.Unsettled();
+        Leave($"same page {samePage}, same player {samePlayer}, page as it was {whole}, FM processing {busy}");
     }
 
     static void Look()
@@ -68,11 +72,12 @@ internal static class PlayerPage
         DropOffer();
         page = found;
         if (found == null || cover.Active || Busy() || Given(found.Key, "player") == null) return;
+        if (following.On) { Show(false); return; }
         Plugin.Steps.Do("put the switch on the page", () =>
         {
             if (offer == null)
             {
-                offer = new Button("Test view", Show);
+                offer = new Button("Test view", () => Show(true));
                 var s = offer.Label.style;
                 (s.position, s.right, s.bottom) = (Position.Absolute, 12, 12);
             }
@@ -84,7 +89,7 @@ internal static class PlayerPage
     {
         if (!ManualSingleton<PanelManager>.Exists()) return null;
         open.Clear();
-        ManualSingleton<PanelManager>.Instance.GetAllOpenPanels(open);
+        Plugin.Steps.Do("ask FM for its open pages", () => ManualSingleton<PanelManager>.Instance.GetAllOpenPanels(open));
         Panel? found = null;
         for (var i = 0; i < open.Count; i++)
             if (open[i] is { } p && p.PanelID is { } id && id.name == name && p.CurrentState == Panel.State.Active && p.panel != null)
@@ -117,34 +122,51 @@ internal static class PlayerPage
         return busyFlags.IsProcessing || busyFlags.IsLoading;
     }
 
-    static void Show()
+    static void Show(bool clicked)
     {
         if (view != null || cover.Active || page == null || page.panel == null || Data() is not { } bindings || Given(page.Key, "player") is not { } player) return;
         var start = Plugin.Now();
         DropOffer();
         EndTrip();
+        following.Opened();
         var shown = page;
         var fms = new List<VisualElement>();
         for (var i = 0; i < shown.hierarchy.childCount; i++) fms.Add(shown.hierarchy.ElementAt(i));
         try
         {
             shownKey = shown.Key;
-            Plugin.Steps.Do("build our view", () => view = new View(bindings, player, shown.layout.height, () => Leave("button"), OpenContract));
+            Plugin.Steps.Do("build our view", () => view = new View(bindings, player, shown.layout.height, () => Leave("button", byUser: true), OpenContract));
             Plugin.Steps.Do("hide FM's content", () => cover.Hide(fms));
             shown.hierarchy.Add(view!.Root);
             shownParts = shown.hierarchy.childCount;
             Plugin.Steps.Do("ask FM for name, number and portrait", view.Start);
         }
-        catch { Leave("could not be shown"); throw; }
-        Plugin.Say($"[P2] view {++swaps} shown: {fms.Count} parts of FM's page hidden, {Plugin.Now() - start:0.0} ms");
+        catch { Leave("could not be shown", broken: true); throw; }
+        var took = Plugin.Now() - start;
+        openings.Add(took);
+        Plugin.Balance.Made("views");
+        var change = "";
+        if (!clicked && leftAt > 0) { var ms = Plugin.Now() - leftAt; change = $", {ms:0} ms after the last player's page was left"; if (ms < 2000) switches.Add(ms); }
+        leftAt = 0;
+        Plugin.Say($"[P2] view {++swaps} shown ({(clicked ? "click" : "follows the player")}{change}): {fms.Count} parts of FM's page hidden, {took:0.0} ms; our views on this page: {Ours(shown)}");
         Plugin.WatchFrames("showing our view");
     }
 
+    /// <summary>Must be 1: never two views on one page.</summary>
+    static int Ours(Panel p)
+    {
+        var n = 0;
+        for (var i = 0; i < p.hierarchy.childCount; i++) if (p.hierarchy.ElementAt(i).name == View.RootName) n++;
+        return n;
+    }
+
     /// <summary>FM's page back, always in this order: FM's content first, then our own things.</summary>
-    public static void Leave(string why)
+    public static void Leave(string why, bool byUser = false, bool broken = false)
     {
         DropOffer();
+        if (broken) following.Left(false, true, Time.unscaledTime);
         if (view == null) return;
+        following.Left(byUser, broken, Time.unscaledTime);
         var gone = view;
         view = null;
         var back = false;
@@ -154,9 +176,16 @@ internal static class PlayerPage
         if (back) restores++;
         (retries, nextRetry) = (0, Time.unscaledTime + .1f);
         Plugin.Say($"[P2] FM's page is back ({why}): every part has its earlier value {back}, our view is off the page {off}; {restores} of {swaps} so far");
-        Plugin.Say("[time] " + Plugin.Steps.Summary());
+        Plugin.Balance.Gone("views");
+        leftAt = following.On ? Plugin.Now() : 0;
+        if (byUser || swaps % 10 == 0)
+        {
+            Plugin.Say("[time] " + Plugin.Steps.Summary());
+            Plugin.Say($"[time] showing our view: {openings.Text()}. From one player to the next: {switches.Text()}");
+            Plugin.Say($"[memory] still open: {Plugin.Balance.Text()}; memory of the mods {GC.GetTotalMemory(false) / 1048576.0:0.0} MB");
+        }
         Plugin.WatchFrames("giving FM's page back");
-        next = Time.unscaledTime + 0.2f;
+        next = following.On ? 0 : Time.unscaledTime + 0.2f;   // following: look at once for the next player
     }
 
     /// <summary>A part that could not be given back is tried again. Until then no new view is offered.</summary>
@@ -183,7 +212,7 @@ internal static class PlayerPage
         var person = TypedValue.CreateCopyFrom(view.Player);
         given.Add(person);
         var name = view.PlayerName;
-        Leave("opening FM's contract page");   // FM keeps and reuses its pages: it must get this one back whole
+        Leave("opening FM's contract page", byUser: true);   // FM keeps and reuses its pages: it must get this one back whole
         Plugin.Say($"[P4] asking FM for {ContractName}, player: {name}");
         try { Plugin.Steps.Do("open FM's contract page", () => ManualSingleton<PanelManager>.Instance.Open(new AssetReferenceT<PanelID>(ContractPage), "person", person)); }
         catch { Plugin.Say("[P4] FM refused"); throw; }

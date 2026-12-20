@@ -1,13 +1,13 @@
 # Experiment: the player page
 
-**State on 20 December 2026: run twice in FM 27.2.1 on a Mac, then removed again.** A view of ours can live inside FM's player page. Version 2 shows the name and the portrait rightly. The long frame comes from loading a font and is not corrected yet.
+**State on 20 December 2026: three versions run in FM 27.2.1 on a Mac, then removed again.** A view of ours can live inside FM's player page and follow from player to player. The long frame of versions 1 and 2 is gone in Version 3. Windows is not tested.
 
 The smallest test of the idea in `docs/DEVELOPMENT_ROADMAP.md`. It is not the design and not the final structure.
 
 ## What it does
 1. When FM's player page is open, a small "Test view" button appears in its bottom right corner. Nothing else changes by itself.
-2. A click hides FM's content on that page and shows: the player's name, FM's own portrait, the club appearances this season, "Open FM's contract page", "Back to FM's page".
-3. FM's page comes back by itself when the player changes, the page closes, FM processes days, or the test makes three errors.
+2. A click hides FM's content on that page and shows: the player's name, shirt number, position, club appearances this season, FM's own portrait, "Open FM's contract page", "Back to FM's page", and a button that takes the portrait away for a test.
+3. The view follows to the next player. FM's page comes back by itself when the page closes, FM processes days, or the test makes three errors.
 
 A value that does not arrive is shown as "not known". There is no made-up data.
 
@@ -16,7 +16,7 @@ A value that does not arrive is shown as "not known". There is no made-up data.
 |---|---|---|
 | Find the page | `PanelManager.GetAllOpenPanels`, page named `PlayerReport` | Verified |
 | Whose page | The value `player` that FM gave the page; used only if it is a plain `PersonReference` | Verified |
-| Name, number | `BindingUtils.Request` for `Name` and `ClubAppearancesThisSeason` | Verified; the name needs unwrapping |
+| Name, numbers, position | `BindingUtils.Request` for `Name`, `SquadNumber`, `PositionCombinedString` and `ClubAppearancesThisSeason` | Verified; the name needs unwrapping |
 | Face | FM's own `PersonPicture` layout, given the player through FM's `BindingRoot`. No facepack folder is read | Verified |
 | Contract page | `PanelManager.Open` with FM's page `PlayerContractCard` and the value `person`. A reading page, not a negotiation | Verified by the owner |
 | Hide and give back | Inline `display` of the page's parts, each restored to its own earlier value | Verified |
@@ -67,6 +67,65 @@ The time inside clicks is counted under "Showing the view", not per frame.
 4. Long frames are measured but not named.
 
 The screenshot is not in this repository: it shows a facepack picture and a club crest.
+
+## Version 3 (0.0.3)
+Build `11609b5eaf49`, 48,640 bytes, 20 December 2026. The build that was tested is the one described here.
+
+### Result in the game
+FM 27.2.1 on a Mac, standard skin, one session of about 8 minutes, one other plugin on (the owner's Second Opinion 0.7.35). The view was shown 43 times, for 26 players. FM was closed without saving and the build was removed.
+
+| Question | Result |
+|---|---|
+| Goalkeeper (Gianluigi Donnarumma) | Name, portrait, GK, shirt number 1 and 42 appearances, all as on FM's page |
+| Other players | 8 players compared with FM's own page, Donnarumma included: shirt number, position and appearances the same |
+| Quick changes | 24 clicks without a pause, 12 down and 12 up: each player shown with their own values and picture. Never more than one view on a page |
+| FM's page given back | 43 of 43, every part read again |
+| No portrait | **Simulated** with a test button: a quiet "No portrait" in the empty frame. The next player had their picture, and so had the first one when opened again |
+| Generated face | Drawn whole, 128 x 128 enlarged to 260 x 260 |
+| Contract page and back | Right player, seen open after 0.3 s, and back |
+| Second Opinion | Its window opens over our view and follows the player. Text was typed in one of its fields: it arrived, and FM did not react. Its settings file is unchanged |
+| Left open by the test | 4 clicks and 4 questions to FM after every check from view 3 to view 43. They wait for FM's queue to pass them; the number does not grow |
+| Crash, error | None |
+| Other files | Game, skin and saves unchanged |
+
+### Time, compared with Version 2
+One session each, on the same Mac. Not an average of many runs.
+
+| | Version 2 | Version 3 |
+|---|---|---|
+| Opening the first player page | 473 ms frame, 461 of it a font | No frame of ours over 16 ms |
+| Font | Opens the computer's Arial | Takes over FM's own (`NotInter-Regular`), already in memory |
+| Showing the view, first time | 23.2 ms | 24.9 ms |
+| Showing the view, later | 5.3 ms or more | 0.7 ms on average, 3.8 at most |
+| From one player to the next | Not possible: the view closed | 0.6 ms on average, 2.2 at most |
+| FM's slowest of the 5 frames after showing | 50 to 100 ms | 33 or 34 ms in 40 of 43; 66, 67 and 79 ms in the others |
+| FM's slowest of the 5 frames after giving back | 33 to 114 ms | 33 to 97 ms |
+| FM's memory, samples 5 s apart | At most 1.7 GB | At most 1.6 GB |
+
+The picture arrives 0.11 to 0.17 s after the rest.
+
+### The first build was rejected
+Build `0f07afc53d0e` looked for a font among the parts of FM's page. It looked at 800 parts for every player, found none, and took up to 32 ms each time. The search was removed: a text without a font of its own takes over the page's font. All results above are from the second build.
+
+### What changed
+- The view stays on from player to player until it is closed.
+- Shirt number and position. The number of Version 2 was the club appearances, not the shirt number; both are shown now.
+- A notice when no picture came after 1.5 s. A picture that comes later takes its place.
+- The log has one line per view with the time of each value, counts what was made and let go, and tells first from later openings.
+
+### Faults and limits found
+1. **FM's own page shows for a moment** between two players, before our view covers it. Caught on one picture. How long it lasts was not measured.
+2. **FM sometimes gives no shirt number** for a player who had one earlier in the session. FM's own page showed none either at that moment for the one player compared. The cause is not known; our view says "not known".
+3. The first showing, 24.9 ms, is in the log but not as a `[slow]` line, because it runs inside the click.
+4. Second Opinion lost the open player after about 50 quick changes, on FM's own page too. It reads a short list of events that FM keeps, and the oldest had dropped out. Visiting another page of FM cured it. Our view does not cause it.
+
+### Checked without the game
+- 93 logic tests pass. The new ones were seen to fail first.
+- Two clean builds gave the same file, without warnings.
+- The finished file has no Harmony hook, no internet access and no edit session.
+
+### Not tested
+A player for whom FM really has no picture, a licensed picture without a facepack, a long session, a day passing while the view is open, other resolutions, Chinese and Korean names, Windows.
 
 ## Version 2 (0.0.2)
 Build `6d34cb507014`, 20 December 2026.
@@ -121,7 +180,7 @@ Measured by name: looking for the page, the switch, building the view, hiding an
 - The finished file has no Harmony hook, no file or internet access and no edit session. It asks FM for two properties: `Name` and `ClubAppearancesThisSeason`.
 
 ### Open
-- The font, and the cases listed as not tested.
+- The font: corrected in Version 3.
 - If FM fills two of the three boxes at once, they would cover each other. The log would show it.
 - A day passing while the view is open was not tried. The view leaves when FM is working, checked 10 times a second.
 - Windows: not tested.
@@ -131,4 +190,4 @@ Measured by name: looking for the page, the switch, building the view, hiding an
 - Between FM closing the page and our giving it back there can be one frame. FM reuses its pages, so this must be watched.
 - Whether FM's own background work for hidden parts goes on is unknown.
 - If another interface mod changes the same page, the result may differ. Test first as the game is, then without that mod.
-- The text font is the computer's Arial; Chinese and Korean names may lack letters.
+- The text font is the one of FM's page. Names in Chinese and Korean were not tried.

@@ -10,7 +10,7 @@ namespace TheFootballExecutive.PlayerPage;
 [BepInPlugin("thefootballexecutive.playerpagetest", "The Football Executive: player page test", Plugin.Version)]
 public sealed class Plugin : BasePlugin
 {
-    public const string Version = "0.0.2";
+    public const string Version = "0.0.3";
     /// <summary>After this many errors the test gives FM's page back and stays off until FM starts again.</summary>
     const int MaxErrors = 3;
     static ManualLogSource log = null!;
@@ -20,6 +20,8 @@ public sealed class Plugin : BasePlugin
     static readonly Times frames = new();
     /// <summary>Finds out what is slow. Silent as long as nothing is.</summary>
     internal static readonly Steps Steps = new(Now, line => Say($"{line}; memory clean-ups of the mods meanwhile: {GC.CollectionCount(0) - cleanups}"));
+    /// <summary>What our code made and let go in this session.</summary>
+    internal static readonly Balance Balance = new();
     static int cleanups, after;
     static double slowest;
     static string afterWhat = "";
@@ -69,11 +71,11 @@ public sealed class Plugin : BasePlugin
         Try("release", Requests.Tick);
         if (!off)
         {
-            if (!Try("page", PlayerPage.Tick)) Try("back after an error", () => PlayerPage.Leave("an error"));
+            if (!Try("page", PlayerPage.Tick)) Try("back after an error", () => PlayerPage.Leave("an error", broken: true));
             if (errors >= MaxErrors)
             {
                 off = true;
-                Try("switch off", () => PlayerPage.Leave("too many errors"));
+                Try("switch off", () => PlayerPage.Leave("too many errors", broken: true));
                 Try("switch off", PlayerPage.DropOffer);
                 log.LogWarning("Switched off after errors: FM's own page is back. Start FM again to retry.");
             }

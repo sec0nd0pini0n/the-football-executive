@@ -44,6 +44,8 @@ public static class PageRule
 public static class Shown
 {
     public const string NotKnown = "not known";
+    /// <summary>FM gives 0 or an odd number to a player without a shirt number.</summary>
+    public static string Shirt(string? raw) => Count(raw) is var t && int.TryParse(t, out var n) && n is >= 1 and <= 99 ? t : NotKnown;
     public static string Count(string? raw) =>
         int.TryParse(raw?.Trim(), System.Globalization.NumberStyles.None, System.Globalization.CultureInfo.InvariantCulture, out var n) ? n.ToString(System.Globalization.CultureInfo.InvariantCulture) : NotKnown;
 }

@@ -30,6 +30,7 @@ internal sealed class Requests
             if (!released) Plugin.Try("value " + property, () => Plugin.Steps.Do("value " + property, () => read(v == null || v.IsNull ? null : v)));
         });
         asked.Add((BindingUtils.Request(bindings, person, property, bindings, callback), callback));
+        Plugin.Balance.Made("questions to FM");
     }
 
     public void Release()
@@ -38,7 +39,7 @@ internal sealed class Requests
         released = true;
         later.Add(Time.frameCount, () =>
         {
-            foreach (var (key, callback) in asked) { var k = key; try { bindings.Unbind(ref k, callback); } catch { } }
+            foreach (var (key, callback) in asked) { var k = key; try { bindings.Unbind(ref k, callback); Plugin.Balance.Gone("questions to FM"); } catch { } }
         });
         later.Add(Time.frameCount, () => { foreach (var v in owned) try { v.Dispose(); } catch { } });
     }
