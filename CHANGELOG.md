@@ -13,3 +13,4 @@
 - 2026-12-20: made clear that Second Opinion goes on as its own product; concept drawing of the Recruitment Centre added.
 - 2026-12-20: three concept mockups of the integration with Second Opinion added. Written down: the TFE core is free, Ko-fi subscriptions are planned for early access, the integration is premium. Nothing is available yet.
 - 2026-12-20: Sponsor button to the Ko-fi page, wiki opened.
+- 2026-12-20: direction of the product written down, with mockups: global navigation, three themes, Executive Launcher, Update Centre, pages that fit a 13-inch screen. The roadmap now has five phases. All of it is design; nothing can be installed.

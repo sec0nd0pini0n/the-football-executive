@@ -81,14 +81,26 @@ All of this belongs to the **premium integration**, not to the free core.
 
 Plans can change when something turns out not to work well inside the game.
 
+## Advice where you need it
+The aim for later: the same advice beside the page you are working on.
+
+| You are | Beside it |
+|---|---|
+| Looking at a player | Verdict and the reasons |
+| Offering a contract | Wage, length, agent |
+| Buying or selling | Opening offer, your maximum, or a fair price |
+| Lending or borrowing | Is it good for the player and for you |
+
+The panel can be resized and folded, and the main recommendation stays in sight. It changes by itself with the player. **It never sends, accepts, refuses or confirms anything.** Which of these pages FM allows is still being researched.
+
 ## Order of work
-1. TFE's own Player Dossier, with two panes
+1. TFE's own Player Dossier, with two panes (a first experiment with made-up data worked on a Mac)
 2. The same on Windows
 3. Verdict and offer advice in the right pane
 4. Recruitment and negotiation
 5. Loans, registration, transfer activity, staff
 
-Each step ends with a test in the game, not with a date. The [roadmap](DEVELOPMENT_ROADMAP.md) shows where TFE itself stands.
+Each step ends with a test in the game, not with a date. The [roadmap](../ROADMAP.md) shows where TFE itself stands.
 
 ## Compatibility
 | | State |
