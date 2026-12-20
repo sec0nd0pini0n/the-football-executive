@@ -89,6 +89,9 @@ Ideas, questions and knowledge about FM 27 are welcome as [issues](https://githu
 
 If you would like to support the work: **[ko-fi.com/sec0nd0pini0n](https://ko-fi.com/sec0nd0pini0n)**
 
+## Emblem
+<p align="center"><img src="assets/branding/emblem-concept.png" alt="Concept of the emblem: a gold shield with the letters TFE, a football and laurel" width="380"><br><sub>Concept, not final</sub></p>
+
 ## Who makes it
 **sec0nd0pini0n** (second 0pini0n) is the founder and project owner. Two AI tools help: Claude (Anthropic) as development assistant and ChatGPT (OpenAI) as technical and product advisor. More in [CREDITS.md](CREDITS.md).
 
