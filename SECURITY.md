@@ -21,4 +21,4 @@ Problems in Football Manager, BepInEx or other mods belong to their makers.
 ## What the project promises
 - No game file is changed, and nothing is written to a career.
 - No passwords or account details are ever asked for.
-- If a later version uses the internet, it will be written here and in the README first.
+- If a later version uses the internet, it will be written here and in the README first. Planned: [a check for new versions](docs/UPDATE_NOTICES.md), which reads one small file, sends nothing about you, installs nothing and can be switched off.

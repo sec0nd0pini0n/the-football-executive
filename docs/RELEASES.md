@@ -11,6 +11,9 @@ Versions follow [semantic versioning](https://semver.org): `MAJOR.MINOR.PATCH`, 
 | Beta | `v0.5.0-beta.1` | Anyone who wants to help test | GitHub pre-release |
 | Stable | `v1.0.0` | Everyone | GitHub release |
 
+## Announcing a version
+TFE will tell its users about new versions by [a small file in this repository](UPDATE_NOTICES.md), changed as the last step of a release. Alpha versions go to the experimental channel, beta to beta, stable to stable.
+
 ## Before any published version
 1. The owner decides to publish it.
 2. All automatic tests pass.

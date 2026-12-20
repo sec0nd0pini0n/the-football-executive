@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="Concept drawing of the Duo page: the player dossier on the left, Second Opinion advice on the right">
+<rect x="0" y="0" width="1600" height="900" fill="#111512"/>
+<rect x="1040" y="0" width="560" height="900" fill="#202820"/>
+<path d="M1040 0L1040 900" stroke="#B49A65" stroke-width="2"/>
+<rect x="48" y="48" width="250" height="310" fill="#202820"/>
+<circle cx="173" cy="170" r="52" fill="#29382E"/><path d="M78 358C82 268 120 240 173 240S264 268 268 358Z" fill="#29382E"/>
+<text x="1000" y="190" font-family="Georgia, 'Times New Roman', serif" font-size="190" fill="#1B221C" text-anchor="end">10</text>
+<text x="338" y="104" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#D8D0BD" text-anchor="start">Player</text>
+<text x="338" y="166" font-family="Georgia, 'Times New Roman', serif" font-size="66" fill="#EEECE5" text-anchor="start">Name</text>
+<text x="338" y="206" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#D8D0BD" text-anchor="start">Midfielder, centre</text>
+<text x="338" y="236" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#92958E" text-anchor="start">24 years, right foot</text>
+<text x="338" y="302" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#92958E" text-anchor="start">Contract until</text>
+<text x="338" y="332" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#EEECE5" text-anchor="start">June 2029</text>
+<text x="506" y="302" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#92958E" text-anchor="start">Wage</text>
+<text x="506" y="332" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#EEECE5" text-anchor="start">90K a week</text>
+<text x="674" y="302" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#92958E" text-anchor="start">Squad status</text>
+<text x="674" y="332" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#EEECE5" text-anchor="start">First team</text>
+<text x="842" y="302" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#92958E" text-anchor="start">Appearances</text>
+<text x="842" y="332" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#EEECE5" text-anchor="start">28 (6)</text>
+<path d="M48 392L1000 392" stroke="#29382E" stroke-width="1"/>
+<text x="48" y="428" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#EEECE5" text-anchor="start">Overview</text>
+<text x="176" y="428" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#92958E" text-anchor="start">Attributes</text>
+<text x="304" y="428" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#92958E" text-anchor="start">Season</text>
+<text x="432" y="428" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#92958E" text-anchor="start">Contract</text>
+<text x="560" y="428" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#92958E" text-anchor="start">Career</text>
+<path d="M48 442L122 442" stroke="#B49A65" stroke-width="2"/>
+<text x="48" y="492" font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#D8D0BD" text-anchor="start">Technical</text>
+<text x="48" y="532" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#EEECE5" text-anchor="start">First touch</text>
+<text x="328" y="532" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#7EAA83" text-anchor="end">15</text>
+<path d="M48 543L328 543" stroke="#29382E" stroke-width="1"/>
+<text x="48" y="566" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#EEECE5" text-anchor="start">Passing</text>
+<text x="328" y="566" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#7EAA83" text-anchor="end">16</text>
+<path d="M48 577L328 577" stroke="#29382E" stroke-width="1"/>
+<text x="48" y="600" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#EEECE5" text-anchor="start">Technique</text>
+<text x="328" y="600" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#EEECE5" text-anchor="end">14</text>
+<path d="M48 611L328 611" stroke="#29382E" stroke-width="1"/>
+<text x="48" y="634" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#EEECE5" text-anchor="start">Tackling</text>
+<text x="328" y="634" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#EEECE5" text-anchor="end">12</text>
+<path d="M48 645L328 645" stroke="#29382E" stroke-width="1"/>
+<text x="48" y="668" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#EEECE5" text-anchor="start">Finishing</text>
+<text x="328" y="668" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#92958E" text-anchor="end">9</text>
+<path d="M48 679L328 679" stroke="#29382E" stroke-width="1"/>
+<text x="376" y="492" font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#D8D0BD" text-anchor="start">Mental</text>
+<text x="376" y="532" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#EEECE5" text-anchor="start">Decisions</text>
+<text x="656" y="532" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#7EAA83" text-anchor="end">15</text>
+<path d="M376 543L656 543" stroke="#29382E" stroke-width="1"/>
+<text x="376" y="566" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#EEECE5" text-anchor="start">Vision</text>
+<text x="656" y="566" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#7EAA83" text-anchor="end">16</text>
+<path d="M376 577L656 577" stroke="#29382E" stroke-width="1"/>
+<text x="376" y="600" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#EEECE5" text-anchor="start">Work rate</text>
+<text x="656" y="600" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#EEECE5" text-anchor="end">13</text>
+<path d="M376 611L656 611" stroke="#29382E" stroke-width="1"/>
+<text x="376" y="634" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#EEECE5" text-anchor="start">Positioning</text>
+<text x="656" y="634" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#EEECE5" text-anchor="end">12</text>
+<path d="M376 645L656 645" stroke="#29382E" stroke-width="1"/>
+<text x="376" y="668" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#EEECE5" text-anchor="start">Composure</text>
+<text x="656" y="668" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#EEECE5" text-anchor="end">14</text>
+<path d="M376 679L656 679" stroke="#29382E" stroke-width="1"/>
+<text x="704" y="492" font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#D8D0BD" text-anchor="start">Physical</text>
+<text x="704" y="532" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#EEECE5" text-anchor="start">Acceleration</text>
+<text x="984" y="532" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#EEECE5" text-anchor="end">12</text>
+<path d="M704 543L984 543" stroke="#29382E" stroke-width="1"/>
+<text x="704" y="566" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#EEECE5" text-anchor="start">Stamina</text>
+<text x="984" y="566" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#7EAA83" text-anchor="end">15</text>
+<path d="M704 577L984 577" stroke="#29382E" stroke-width="1"/>
+<text x="704" y="600" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#EEECE5" text-anchor="start">Balance</text>
+<text x="984" y="600" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#EEECE5" text-anchor="end">13</text>
+<path d="M704 611L984 611" stroke="#29382E" stroke-width="1"/>
+<text x="704" y="634" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#EEECE5" text-anchor="start">Strength</text>
+<text x="984" y="634" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#92958E" text-anchor="end">11</text>
+<path d="M704 645L984 645" stroke="#29382E" stroke-width="1"/>
+<text x="704" y="668" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#EEECE5" text-anchor="start">Pace</text>
+<text x="984" y="668" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#EEECE5" text-anchor="end">12</text>
+<path d="M704 679L984 679" stroke="#29382E" stroke-width="1"/>
+<text x="48" y="748" font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#D8D0BD" text-anchor="start">Season</text>
+<text x="48" y="786" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#92958E" text-anchor="start">Matches</text>
+<text x="48" y="822" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#EEECE5" text-anchor="start">28 (6)</text>
+<text x="288" y="786" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#92958E" text-anchor="start">Goals</text>
+<text x="288" y="822" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#EEECE5" text-anchor="start">4</text>
+<text x="528" y="786" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#92958E" text-anchor="start">Assists</text>
+<text x="528" y="822" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#EEECE5" text-anchor="start">9</text>
+<text x="768" y="786" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#92958E" text-anchor="start">Average rating</text>
+<text x="768" y="822" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#EEECE5" text-anchor="start">7.21</text>
+<text x="1080" y="82" font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#D8D0BD" text-anchor="start">Second Opinion</text>
+<text x="1560" y="82" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#92958E" text-anchor="end">Player Name</text>
+<path d="M1080 104L1560 104" stroke="#29382E" stroke-width="1"/>
+<text x="1080" y="140" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#92958E" text-anchor="start">Verdict</text>
+<text x="1080" y="190" font-family="Georgia, 'Times New Roman', serif" font-size="46" fill="#EEECE5" text-anchor="start">Good choice</text>
+<rect x="1080" y="208" width="360" height="4" fill="#7EAA83"/>
+<rect x="1440" y="208" width="120" height="4" fill="#29382E"/>
+<text x="1080" y="244" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#92958E" text-anchor="start">Fairly sure: not fully scouted yet</text>
+<text x="1080" y="300" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#92958E" text-anchor="start">Open with</text>
+<text x="1330" y="300" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#92958E" text-anchor="start">Never above</text>
+<text x="1080" y="346" font-family="Georgia, 'Times New Roman', serif" font-size="44" fill="#EEECE5" text-anchor="start">18M</text>
+<text x="1330" y="346" font-family="Georgia, 'Times New Roman', serif" font-size="44" fill="#EEECE5" text-anchor="start">24M</text>
+<path d="M1080 374L1560 374" stroke="#29382E" stroke-width="1"/>
+<text x="1080" y="408" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#92958E" text-anchor="start">Estimated value</text>
+<text x="1560" y="408" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#EEECE5" text-anchor="end">21M</text>
+<text x="1080" y="444" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#92958E" text-anchor="start">Contract to offer</text>
+<text x="1560" y="444" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#EEECE5" text-anchor="end">4 years</text>
+<text x="1080" y="480" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#92958E" text-anchor="start">Development</text>
+<text x="1560" y="480" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#EEECE5" text-anchor="end">Room to grow</text>
+<path d="M1080 498L1560 498" stroke="#29382E" stroke-width="1"/>
+<text x="1080" y="534" font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#D8D0BD" text-anchor="start">Why</text>
+<rect x="1080" y="557" width="4" height="14" fill="#7EAA83"/>
+<text x="1098" y="568" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#EEECE5" text-anchor="start">Better than your second choice in his position</text>
+<rect x="1080" y="589" width="4" height="14" fill="#7EAA83"/>
+<text x="1098" y="600" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#EEECE5" text-anchor="start">His club is open to offers</text>
+<rect x="1080" y="621" width="4" height="14" fill="#C6A46C"/>
+<text x="1098" y="632" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#EEECE5" text-anchor="start">Other clubs are interested</text>
+<rect x="1080" y="653" width="4" height="14" fill="#C87970"/>
+<text x="1098" y="664" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#EEECE5" text-anchor="start">Wage above your usual limit</text>
+<path d="M1080 690L1560 690" stroke="#29382E" stroke-width="1"/>
+<text x="1080" y="726" font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#D8D0BD" text-anchor="start">Alternatives</text>
+<text x="1080" y="760" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#EEECE5" text-anchor="start">Player A</text>
+<text x="1250" y="760" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#92958E" text-anchor="start">Nearly as good</text>
+<text x="1560" y="760" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#EEECE5" text-anchor="end">12M</text>
+<text x="1080" y="794" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#EEECE5" text-anchor="start">Player B</text>
+<text x="1250" y="794" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#92958E" text-anchor="start">Younger</text>
+<text x="1560" y="794" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#EEECE5" text-anchor="end">9M</text>
+<text x="1080" y="828" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#EEECE5" text-anchor="start">Player C</text>
+<text x="1250" y="828" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#92958E" text-anchor="start">Same level</text>
+<text x="1560" y="828" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#EEECE5" text-anchor="end">15M</text>
+<rect x="0" y="862" width="1600" height="38" fill="#0C0F0D"/>
+<text x="800" y="887" font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#D8D0BD" text-anchor="middle">Concept drawing, not a screenshot. Nothing here exists in the game yet, and every value is made up.</text>
+</svg>

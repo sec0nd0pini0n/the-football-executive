@@ -15,6 +15,9 @@ Each phase ends with a check, not a date.
 
 The study is done (20 December 2026). Phase 1 is in progress; nothing after it has started. Tasks are in the [milestones](https://github.com/sec0nd0pini0n/the-football-executive/milestones).
 
+## Paid expansion with Second Opinion
+Its own line of work, [described here](SECOND_OPINION.md). It starts only after the Player Dossier of phase 2 stands, and the phases above don't wait for it.
+
 ## Smallest proof of concept
 On the **player page only**, a plain panel with no design that shows: the player's real name, **FM's own portrait widget with the DF11 face**, one real number, and a button back to FM's view.
 
