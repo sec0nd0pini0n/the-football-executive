@@ -35,11 +35,22 @@ Details are in the [plan for the three flagship screens](docs/FLAGSHIP_SCREENS_P
 [All six concept pictures](docs/CONCEPTS.md)
 
 ## Second Opinion × The Football Executive
-<p align="center"><a href="docs/SECOND_OPINION.md"><img src="assets/concepts/duo-concept.svg" alt="Concept drawing: the player dossier on the left, Second Opinion's advice on the right" width="100%"></a><br><sub><b>Concept drawing, not a screenshot.</b> Every value is made up.</sub></p>
+<p align="center"><img src="assets/concepts/second-opinion-concept-duo.png" alt="Two pages side by side: the player on the left, Second Opinion on the right. Concept mockup, not an implemented feature" width="100%"><br><sub><b>Concept mockup — proposed design, not an implemented feature.</b> Made with ChatGPT (OpenAI). All figures are invented. Names, likenesses and crests belong to their owners, who are not connected to this project.</sub></p>
 
-The player on the left, the advice on the right. A planned **paid expansion** brings [Second Opinion](https://github.com/sec0nd0pini0n/second-opinion), the transfer, contract and loan adviser for FM27, into TFE's own pages: verdict, opening offer, your maximum, development, alternatives and more.
+The player on the left, the advice on the right. A planned **premium integration** brings [Second Opinion](https://github.com/sec0nd0pini0n/second-opinion), the transfer, contract and loan adviser for FM27, into TFE's own pages: verdict, opening offer, your maximum, development, alternatives and more.
 
-It is not available yet, and TFE will work without it. **[Read about the collaboration](docs/SECOND_OPINION.md)**
+It is not available yet, and TFE works without it. **[Read about the collaboration and see all three mockups](docs/SECOND_OPINION.md)**
+
+## Free, with early access for supporters
+**The Football Executive is free.** That means the core and its stable public releases.
+
+| | What you get |
+|---|---|
+| **Everyone** | The free TFE core and all stable public releases |
+| **Ko-fi subscribers** (planned) | Early access to chosen test builds, previews and supporter updates |
+| **Second Opinion × TFE** (planned) | A premium integration with its own paid access |
+
+Subscriptions support the development. They don't lock the core away: early access means earlier, not instead. Nothing is open yet, and no price is set.
 
 ## How it works
 ```mermaid

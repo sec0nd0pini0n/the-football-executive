@@ -8,7 +8,7 @@
 
 | Products | |
 |---|---|
-| [Second Opinion × TFE](SECOND_OPINION.md) | The planned paid expansion |
+| [Second Opinion × TFE](SECOND_OPINION.md) | The planned premium integration, mockups, what is free |
 | [Update notices](UPDATE_NOTICES.md) | How TFE will tell you about a new version |
 
 | Design | |

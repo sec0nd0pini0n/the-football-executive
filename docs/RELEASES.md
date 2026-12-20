@@ -11,6 +11,9 @@ Versions follow [semantic versioning](https://semver.org): `MAJOR.MINOR.PATCH`, 
 | Beta | `v0.5.0-beta.1` | Anyone who wants to help test | GitHub pre-release |
 | Stable | `v1.0.0` | Everyone | GitHub release |
 
+## Who gets what
+The core is free, and so is every stable public release. Ko-fi subscribers are planned to get chosen alpha and beta builds earlier. The premium integration with Second Opinion has its own access, its own version numbers and its own releases. Nothing is open yet.
+
 ## Announcing a version
 TFE will tell its users about new versions by [a small file in this repository](UPDATE_NOTICES.md), changed as the last step of a release. Alpha versions go to the experimental channel, beta to beta, stable to stable.
 
