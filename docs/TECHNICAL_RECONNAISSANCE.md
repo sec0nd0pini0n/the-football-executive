@@ -44,8 +44,8 @@ So a skin alone can recolour and restyle, but not give new layouts.
 
 ## Adding our own interface
 - A plugin can add its own UI Toolkit elements to the game's main panel, with text, pictures, input and scrolling, on Mac and Windows. **Verified**
-- Adding elements inside a game page, or hiding a page's content and showing ours, is an **Experiment**. Nothing in the files forbids it.
-- Placing the game's own compiled widgets inside our layout is an **Experiment**.
+- Hiding a page's content and showing ours inside the same page: **Verified** on the player page, one run on a Mac.
+- Placing a compiled layout of the game inside ours: **Verified** with `PersonPicture`.
 
 ## Game data
 The game hands out data through "bindings": ask an object for a named property, get the value in a callback.
@@ -64,7 +64,8 @@ The game hands out data through "bindings": ask an object for a named property, 
 - The game shows people with one shared widget, `PersonPicture`. It takes a `person` value and an optional `team`, and chooses between a manager portrait and a picture with a generated (newgen) source. **Found**
 - Generated faces come from a separate portrait manager with its own cache. **Found**
 - There are separate small, table and large versions; the player page header uses the same widget. **Found**
-- How a facepack picture is picked over the licensed one, and what is shown when none exists: **Unknown**.
+- Given a person, `PersonPicture` showed the picture of the installed DF11 pack by itself: **Verified** for one player.
+- What is shown when no picture exists: **Unknown**.
 
 **Consequence:** reuse `PersonPicture` and hand it a person. Never read the facepack folder or build a picture database.
 

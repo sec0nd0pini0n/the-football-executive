@@ -9,9 +9,9 @@ Names only, as the game's type list gives them. Grades as in the reconnaissance.
 | Values | `SI.Core.TypedValue` | Verified |
 | Start of the chain | `GameReference` > `GameCurrentManager` > `ManagedClubTeam` > `Club`, `Players` | Verified |
 | Busy state | `ContinueManagerModule` `IsProcessing`, `IsLoading` | Verified |
-| Page manager | `SI.Bindable.PanelManager.Open`, `GetAllOpenPanels` | Experiment |
-| A page's own values | `Panel.Key` with `Bindings.Get` | Experiment |
-| Giving a layout its values | `SI.Bindable.BindingRoot.Bind` | Experiment |
+| Page manager | `SI.Bindable.PanelManager.Open`, `GetAllOpenPanels` | `GetAllOpenPanels` Verified; `Open` ran without an error, result to be confirmed |
+| A page's own values | `Panel.Key` with `Bindings.Get` | Verified |
+| Giving a layout its values | `SI.Bindable.BindingRoot.Bind` | Verified with `PersonPicture` |
 | Texts in FM's language | `SI.Translation.TranslationManager.Translate` | Experiment |
 | Skins | `FM.Lattice.LatticeSubsystem`, `SkinCatalog`, `SkinManifest` | Found |
 | Generated faces | `FM.UI.NewGenPortraitManager` | Found |

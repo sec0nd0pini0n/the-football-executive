@@ -2,4 +2,5 @@
 
 ## Unreleased
 - 2026-12-20: project started. Technical study, architecture, design system and roadmap written. Nothing to install yet.
-- 2026-12-20: experiment for the player page built. Not run in the game yet.
+- 2026-12-20: experiment for the player page built.
+- 2026-12-20: first run in the game on a Mac. A view of ours works inside FM's player page with FM's own portrait. The name is still shown wrongly.
