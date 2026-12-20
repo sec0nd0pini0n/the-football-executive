@@ -33,4 +33,4 @@ The detailed rules for AI tools are in [docs/CLAUDE_CODE_RULES.md](docs/CLAUDE_C
 Use the public name you want to be known by. The owner is always named sec0nd0pini0n or second 0pini0n. Real names are never added for anyone, in files or commit messages, unless that person asks for it.
 
 ## Never commit
-Game files or anything taken out of them (assemblies, bundles, layouts, style sheets, images, fonts), decompiled code, facepacks, logos, save files, logs, passwords, tokens, or personal details such as names, emails and home folder paths.
+Game files or anything taken out of them (assemblies, bundles, layouts, style sheets, images, fonts), decompiled code, facepacks, logos, save files, logs, passwords, tokens, or personal details such as names, emails and home folder paths. The concept pictures in `assets/concepts` are the only exception for logos, decided by the owner.
