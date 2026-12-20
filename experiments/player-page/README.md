@@ -2,7 +2,7 @@
 
 **State on 20 December 2026: run once in FM 27.2.1 on a Mac, then removed again.** A view of ours can live inside FM's player page. One fault found (the name), two points still open.
 
-The smallest test of the idea in `docs/DEVELOPMENT_ROADMAP.md`. It is not the design and not the final structure.
+The smallest test of the idea in `ROADMAP.md`. It is not the design and not the final structure.
 
 ## What it does
 1. When FM's player page is open, a small "Test view" button appears in its bottom right corner. Nothing else changes by itself.

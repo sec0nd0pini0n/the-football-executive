@@ -7,6 +7,7 @@ Updated 20 December 2026.
 | Repository and documents | Done |
 | Technical study | Done from files and earlier logs, on FM 27.2.1 |
 | Proof of concept | Run once in the game on a Mac. The main idea works; a second short run is needed. [Results](../experiments/player-page/README.md) |
+| Navigation, themes, Launcher, Update Centre | Designed on paper, with mockups. Not built, not tested |
 | Skin, components, screens | Not started |
 | Code in this repository | The commit check and the experiment in `experiments/player-page` |
 

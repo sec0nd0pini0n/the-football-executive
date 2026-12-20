@@ -15,7 +15,7 @@ Versions follow [semantic versioning](https://semver.org): `MAJOR.MINOR.PATCH`, 
 The core is free, and so is every stable public release. Ko-fi subscribers are planned to get chosen alpha and beta builds earlier. The premium integration with Second Opinion has its own access, its own version numbers and its own releases. Nothing is open yet.
 
 ## Announcing a version
-TFE will tell its users about new versions by [a small file in this repository](UPDATE_NOTICES.md), changed as the last step of a release. Alpha versions go to the experimental channel, beta to beta, stable to stable.
+TFE will tell its users about new versions by [a small file in this repository](UPDATE_CENTRE.md), changed as the last step of a release. Alpha versions go to the experimental channel, beta to beta, stable to stable.
 
 ## Before any published version
 1. The owner decides to publish it.

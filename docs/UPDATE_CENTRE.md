@@ -1,6 +1,30 @@
-# Update notices
+# Update Centre
 
-How TFE will tell you about a new version. **This is a design. Nothing of it is built, and no version file is online yet.**
+One place that says which of your mods have a newer version. **This is a design. Nothing of it is built, and TFE's version file is not online yet.**
+
+<p align="center"><img src="../assets/concepts/direction/update-centre.png" alt="List of mods with their versions, and the details of one update. Concept mockup, not an implemented feature" width="100%"><br><sub><b>Concept mockup — proposed design, not an implemented feature.</b></sub></p>
+
+## What it covers
+| Product | Source of the newest version |
+|---|---|
+| The Football Executive | Its own version file, below |
+| Second Opinion, Free and Paid | Its public `version.txt`, only read. Second Opinion's own notice stays as it is |
+| Other mods and skins | Only an official source that its maker publishes and that has been checked. Otherwise "not known" |
+
+For another maker's product TFE reads a version number and, if there is one, a short text. It never reads or passes on their download, and the button opens **their** official page.
+
+## Five actions
+| | |
+|---|---|
+| Check for updates | Asks again, at most once a minute |
+| Release notes | What changed |
+| Visit the official page | Opens the browser |
+| Remind me later | Quiet for three days |
+| Dismiss | Quiet about this version. A newer one shows again |
+
+**TFE never downloads, installs, replaces or removes a mod.** Without a connection, or with a broken answer, FM starts exactly as always.
+
+The rest of this page describes the notice and the file for TFE itself.
 
 ## What you will see
 ```text
@@ -14,11 +38,10 @@ What's new
   Improved player dossier
   Better navigation
 
-[ View update ]   [ Remind me later ]
+[ View ]
 ```
 - In a corner, once per session, never during a match or while FM is working. It doesn't take the keyboard.
-- **View update** opens the official page in the browser. TFE downloads and installs nothing.
-- **Remind me later** hides it for three days. A still newer version shows at once.
+- **View** opens the Update Centre with the actions above.
 - A switch in TFE's settings turns the check off. Then nothing is asked at all.
 
 ## How it works

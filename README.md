@@ -8,13 +8,14 @@
   <a href="LICENSE"><img alt="All rights reserved" src="https://img.shields.io/badge/licence-all%20rights%20reserved-292D29?labelColor=202820"></a>
 </p>
 
-**The Football Executive** is an original interface redesign for Football Manager 2027. It aims for the feeling of a football club's executive office: quiet, precise, and laid out like a fine magazine.
+**The Football Executive** is an original interface redesign for Football Manager 2027. It should feel like running a great football club from its executive offices: quiet, precise, with everything that matters in view.
 
 > [!IMPORTANT]
 > The project is in **early development. There is nothing to download or install yet.** Everything below called "planned" does not exist today.
 
 ## Vision
-- **An editorial layout.** Clear order, generous space, strong portraits, figures that line up.
+- **More than new colours.** Pages are laid out anew: clear order, strong portraits, figures that line up.
+- **See it, don't scroll for it.** Designed for a 13-inch laptop first, with room to grow on large screens.
 - **One design language** for every screen, with the same navigation and the same parts.
 - **The game stays whole.** FM's own functions, actions and data keep working.
 - **Honest data.** A value that FM does not give is shown as "not known", never guessed.
@@ -29,7 +30,21 @@
 
 Details are in the [plan for the three flagship screens](docs/FLAGSHIP_SCREENS_PLAN.md).
 
-### Concept
+## The direction
+| | |
+|---|---|
+| [Global navigation](docs/GLOBAL_NAVIGATION.md) | Sections on top, the pages of the open section at the side |
+| [Three themes](docs/DESIGN_SYSTEM.md) | The Football Executive, Football Intelligence, Matchday |
+| [Executive Launcher](docs/EXECUTIVE_LAUNCHER.md) | Your career first, your mods and their versions beside it |
+| [Update Centre](docs/UPDATE_CENTRE.md) | What has a newer version. It installs nothing |
+| [Screen first](docs/SCREEN_FIRST_DESIGN.md) | Whole pages in one view |
+
+<p align="center"><img src="assets/concepts/direction/navigation-c-hybrid.png" alt="Club page with the planned navigation. Concept mockup, not an implemented feature" width="100%"><br><sub><b>Concept mockup — proposed design, not an implemented feature.</b></sub></p>
+
+<table><tr><td width="50%"><img src="assets/concepts/direction/theme-football-intelligence.png" alt="Theme Football Intelligence, concept mockup"></td><td width="50%"><img src="assets/concepts/direction/theme-matchday.png" alt="Theme Matchday, concept mockup"></td></tr><tr><td><img src="assets/concepts/direction/executive-launcher.png" alt="Executive Launcher, concept mockup"></td><td><img src="assets/concepts/direction/update-centre.png" alt="Update Centre, concept mockup"></td></tr></table>
+<p align="center"><sub><b>Concept mockups — proposed design, not implemented features.</b></sub></p>
+
+### The mood of the Player Dossier
 <p align="center"><img src="assets/concepts/player-dossier-concept-5.png" alt="Concept picture of the Player Dossier, not a screenshot" width="85%"><br><sub><b>Concept picture made with AI, not a screenshot.</b> Nothing of this exists in the game yet, and the figures are invented. Names, likenesses and crests belong to their owners, who are not connected to this project.</sub></p>
 
 [All six concept pictures](docs/CONCEPTS.md)
@@ -50,7 +65,7 @@ It is not available yet, and TFE works without it. **[Read about the collaborati
 | **Ko-fi subscribers** (planned) | Early access to chosen test builds, previews and supporter updates |
 | **Second Opinion × TFE** (planned) | A premium integration with its own paid access |
 
-Subscriptions support the development. They don't lock the core away: early access means earlier, not instead. Nothing is open yet, and no price is set.
+Subscriptions support the development. They don't lock the core away: early access means earlier, not instead. Subscriptions are not open yet, and no price is set. [More about support](docs/KO_FI_SUPPORT.md)
 
 ## How it works
 ```mermaid
@@ -93,16 +108,15 @@ The full notes are with the [experiment](experiments/player-page/README.md).
 | Mac with Intel, Game Pass | Not planned |
 
 ## Roadmap
-1. **Technical proof of concept** (in progress)
-2. Player Dossier
-3. Squad management
-4. Club Executive Report
-5. Global interface redesign
-6. Competition, recruitment and tactical systems
-7. Performance and compatibility
-8. Public release
+| Phase | Label |
+|---|---|
+| 1 Foundation | In development |
+| 2 Executive experience | Planned, parts in research |
+| 3 Recruitment and transfers | Planned, parts in research |
+| 4 Football intelligence | Research |
+| 5 The complete executive interface | Long-term vision |
 
-Each phase ends with a check, not a date: see the [roadmap](docs/DEVELOPMENT_ROADMAP.md) and the [milestones](https://github.com/sec0nd0pini0n/the-football-executive/milestones).
+Each phase ends with a check, not a date: see the [roadmap](ROADMAP.md).
 
 ## Find your way
 [Development board](https://github.com/users/sec0nd0pini0n/projects/2) · [Discussions](https://github.com/sec0nd0pini0n/the-football-executive/discussions) · [All documents](docs/README.md) · [Folders](docs/REPOSITORY_STRUCTURE.md) · [Design system](docs/DESIGN_SYSTEM.md) · [Changelog](CHANGELOG.md)
