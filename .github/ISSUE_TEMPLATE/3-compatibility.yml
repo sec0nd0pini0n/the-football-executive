@@ -1,0 +1,62 @@
+name: "Compatibility report"
+description: "How it behaves with a system, FM version, screen size or other mod."
+labels: ["compatibility"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **There is no public version yet.** Please leave out your real name, email address and folder paths, and don't attach game files, save files or facepacks.
+  - type: dropdown
+    id: result
+    attributes:
+      label: "Result"
+      options:
+        - "Works"
+        - "Works with faults"
+        - "Does not work"
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: "What did you see?"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: "Version or commit of The Football Executive"
+      placeholder: "A commit or branch name"
+    validations:
+      required: true
+  - type: input
+    id: fm
+    attributes:
+      label: "FM version"
+      placeholder: "27.2.1"
+    validations:
+      required: true
+  - type: dropdown
+    id: system
+    attributes:
+      label: "System"
+      options:
+        - "Windows, Steam"
+        - "Windows, Epic"
+        - "Mac with Apple Silicon"
+        - "Other"
+    validations:
+      required: true
+  - type: input
+    id: screen
+    attributes:
+      label: "Screen size and display scaling"
+      placeholder: "2560x1440, 100 %"
+    validations:
+      required: false
+  - type: input
+    id: mods
+    attributes:
+      label: "Other mods, skins and facepacks in use"
+    validations:
+      required: false

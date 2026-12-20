@@ -2,13 +2,13 @@
 
 | Item | State |
 |---|---|
-| macOS on Apple Silicon, Steam, 27.2.1 | Plugins run (Verified). This project: not run yet |
+| macOS on Apple Silicon, Steam, 27.2.1 | Plugins run (Verified). This project: player page experiment run once, version 1 |
 | Windows, Steam, 27.2.1 | Plugins run (Verified). This project: not run yet |
 | macOS on Intel | Not possible with the loader used here |
 | Windows, Epic | Unknown |
 | Game Pass | Not planned |
 | FM update | Names of pages, classes and properties may change. Each screen checks what it needs and otherwise leaves FM's page alone |
-| DF11 and other facepacks | Expected to work, because FM's own portrait widget is reused. To be proven in the proof of concept |
+| DF11 and other facepacks | Expected to work, because FM's own portrait widget is reused. Verified with DF11 for one player in the experiment |
 | Logo and kit packs | Same approach |
 | Other skins | Only one skin can be chosen at a time |
 | Other interface plugins | May change the same pages. Detected where possible, then we step back |

@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Builds only. Nothing here copies anything into the game.
+       dotnet build -p:FM27BepInEx="<folder that holds core and interop>" -->
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <LangVersion>12.0</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <AssemblyName>TheFootballExecutive.PlayerPageTest</AssemblyName>
+    <RootNamespace>TheFootballExecutive.PlayerPage</RootNamespace>
+    <Version>0.0.1</Version>
+    <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <DebugType>none</DebugType>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+  </PropertyGroup>
+  <ItemGroup><Compile Include="../logic/*.cs" /></ItemGroup>
+  <ItemGroup>
+    <Core Include="BepInEx.Core;BepInEx.Unity.IL2CPP;SemanticVersioning;Il2CppInterop.Runtime" />
+    <Game Include="Il2Cppmscorlib;UnityEngine.CoreModule;UnityEngine.UIElementsModule;UnityEngine.TextCoreTextEngineModule;UnityEngine.TextRenderingModule;UnityEngine.IMGUIModule;Unity.Addressables;Unity.ResourceManager;FM.UI;SI.Bindable;SI.Bindable.Reference.Core;SI.Core;SI.UI;SI.Interop;SI.Input;FM.GamePlugin" />
+    <Reference Include="@(Core)"><HintPath>$(FM27BepInEx)/core/%(Identity).dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="@(Game)"><HintPath>$(FM27BepInEx)/interop/%(Identity).dll</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+  <Target Name="NeedsGame" BeforeTargets="ResolveAssemblyReferences" Condition="!Exists('$(FM27BepInEx)/interop/SI.Bindable.dll')">
+    <Error Text="Give the BepInEx folder of a mod-ready FM27: -p:FM27BepInEx=..." />
+  </Target>
+</Project>

@@ -4,14 +4,16 @@ Each phase ends with a check, not a date.
 
 | Phase | Content | Finished when |
 |---|---|---|
-| 0a Study | Documents | Done, 20 December 2026 |
-| 0b Proof of concept | See below | All four questions answered in the game, on Mac and Windows |
-| 1 Design system | Skin with colours and type, core components | Ten common screens readable; components shown on a test page |
-| 2 Flagship screens | Roster, Dossier, Executive Report, in this order | Real data, FM functions intact, inside the performance budget |
-| 3 Major screens | Tactics, recruitment, competitions, training, finances | Each passes the feasibility check first |
-| 4 Further screens | Matchday, media, staff, history | Same |
-| 5 Compatibility | Resolutions, facepacks, updates, both systems | Test list passed |
-| 6 Release | Package, guide, upkeep | Works on a computer that never had it |
+| 1 Technical proof of concept | Study, player page experiment | All four questions below answered in the game, on Mac and Windows |
+| 2 Player Dossier | Shared base (access layer, way back, first components, colours and type), then the dossier | Data equal FM's page, FM's functions intact, inside the time budget |
+| 3 Squad management | First-Team Roster: table, availability, contracts, position map | Same |
+| 4 Club Executive Report | League, fixtures, finances, honours, facilities | Same |
+| 5 Global interface redesign | The skin for the whole game | Ten common screens readable, then all |
+| 6 Competition, recruitment and tactical systems | Further screens | Each passes a feasibility check first |
+| 7 Performance and compatibility | Screen sizes, facepacks, FM updates, both systems | Test list passed |
+| 8 Public release | Package, guide, upkeep | Works on a computer that never had it |
+
+The study is done (20 December 2026). Phase 1 is in progress; nothing after it has started. Tasks are in the [milestones](https://github.com/sec0nd0pini0n/the-football-executive/milestones).
 
 ## Smallest proof of concept
 On the **player page only**, a plain panel with no design that shows: the player's real name, **FM's own portrait widget with the DF11 face**, one real number, and a button back to FM's view.

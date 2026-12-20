@@ -12,7 +12,7 @@ Starts only after the proof of concept passed. Property names and grades: [GAME_
 Done when an empty view opens and closes 50 times without an error.
 
 ## 1. Squad Overview: the First-Team Roster
-First, because FM's own table already does sorting, views and scrolling.
+Built second (phase 3). FM's own table already does sorting, views and scrolling.
 
 **FM pages:** `TeamSquadReport`, `SquadScreen`.
 
@@ -29,6 +29,8 @@ Steps: (a) masthead and restyled table; (b) tabs; (c) availability; (d) position
 **Must stay:** sorting, FM's views, multi-select, right-click, quick pick, drag.
 
 ## 2. Player Profile: the Player Dossier
+Built first (phase 2), because the experiment already works on this page.
+
 **FM pages:** `PlayerReport`, `PlayerReportPerformance`, `PlayerReportPersonal`.
 
 ```text

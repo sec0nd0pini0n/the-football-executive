@@ -9,5 +9,5 @@
 7. Write the test before the code where the game is not needed.
 8. Measure performance; don't assume it.
 9. This repository is public: run `tools/check-public.sh`, name no other mods, add no personal details, nothing taken out of the game.
-10. Do not install, release or publish without the owner's yes.
+10. Do not install in the game or release without the owner's yes. Finished, checked work is pushed to its branch; `main` changes by pull request.
 11. Say plainly what was not tested.
