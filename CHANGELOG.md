@@ -12,3 +12,4 @@
 - 2026-12-20: the collaboration with Second Opinion announced, a planned paid expansion. Design of the update notices written. Neither exists yet.
 - 2026-12-20: made clear that Second Opinion goes on as its own product; concept drawing of the Recruitment Centre added.
 - 2026-12-20: three concept mockups of the integration with Second Opinion added. Written down: the TFE core is free, Ko-fi subscriptions are planned for early access, the integration is premium. Nothing is available yet.
+- 2026-12-20: Sponsor button to the Ko-fi page, wiki opened.
