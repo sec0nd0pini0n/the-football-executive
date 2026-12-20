@@ -1,5 +1,1 @@
 blank_issues_enabled: false
-contact_links:
-  - name: Security problem or private details
-    url: https://github.com/sec0nd0pini0n/the-football-executive/security/advisories/new
-    about: Please report these privately, not as an issue.

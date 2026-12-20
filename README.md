@@ -4,6 +4,7 @@
   <img alt="Status: early development" src="https://img.shields.io/badge/status-early%20development-B49A65?labelColor=202820">
   <img alt="Download: none yet" src="https://img.shields.io/badge/download-none%20yet-C87970?labelColor=202820">
   <a href="docs/COMPATIBILITY_REPORT.md"><img alt="Tested on FM 27.2.1 for Mac, experiment only" src="https://img.shields.io/badge/experiment%20run%20on-FM%2027.2.1%20(Mac)-29382E?labelColor=202820"></a>
+  <a href="https://github.com/sec0nd0pini0n/the-football-executive/actions/workflows/checks.yml"><img alt="Automatic checks of the logic, not of the game" src="https://github.com/sec0nd0pini0n/the-football-executive/actions/workflows/checks.yml/badge.svg?branch=main"></a>
   <a href="LICENSE"><img alt="All rights reserved" src="https://img.shields.io/badge/licence-all%20rights%20reserved-292D29?labelColor=202820"></a>
 </p>
 
@@ -81,7 +82,7 @@ The full notes are with the [experiment](experiments/player-page/README.md).
 Each phase ends with a check, not a date: see the [roadmap](docs/DEVELOPMENT_ROADMAP.md) and the [milestones](https://github.com/sec0nd0pini0n/the-football-executive/milestones).
 
 ## Find your way
-[All documents](docs/README.md) · [Folders](docs/REPOSITORY_STRUCTURE.md) · [Design system](docs/DESIGN_SYSTEM.md) · [Changelog](CHANGELOG.md)
+[Development board](https://github.com/users/sec0nd0pini0n/projects/2) · [All documents](docs/README.md) · [Folders](docs/REPOSITORY_STRUCTURE.md) · [Design system](docs/DESIGN_SYSTEM.md) · [Changelog](CHANGELOG.md)
 
 ## Take part
 Ideas, questions and knowledge about FM 27 are welcome as [issues](https://github.com/sec0nd0pini0n/the-football-executive/issues/new/choose). Outside code is not accepted yet. Please read [CONTRIBUTING.md](CONTRIBUTING.md) first, and [SECURITY.md](SECURITY.md) for anything that should not be public.
