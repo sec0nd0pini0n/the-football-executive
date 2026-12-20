@@ -77,7 +77,7 @@ FM 27.2.1 on a Mac, standard skin, one session of about 8 minutes, one other plu
 | Question | Result |
 |---|---|
 | Goalkeeper (Gianluigi Donnarumma) | Name, portrait, GK, shirt number 1 and 42 appearances, all as on FM's page |
-| Other players | 8 players compared with FM's own page, Donnarumma included: shirt number, position and appearances the same |
+| Other players | 7 players compared with FM's own page, Donnarumma included: shirt number and position the same for all 7, appearances for the 6 where they were compared |
 | Quick changes | 24 clicks without a pause, 12 down and 12 up: each player shown with their own values and picture. Never more than one view on a page |
 | FM's page given back | 43 of 43, every part read again |
 | No portrait | **Simulated** with a test button: a quiet "No portrait" in the empty frame. The next player had their picture, and so had the first one when opened again |
