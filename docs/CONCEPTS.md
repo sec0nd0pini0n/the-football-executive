@@ -25,4 +25,9 @@ They show the mood the design aims for: dark green, champagne, a serif for names
 ## Concept 6
 ![Concept picture 6 of the Player Dossier, not a screenshot](../assets/concepts/player-dossier-concept-6.png)
 
+## Concept drawing: the Duo page
+The planned [expansion with Second Opinion](SECOND_OPINION.md). Drawn for this project, without real players or crests. Not a screenshot, and every value is made up.
+
+![Concept drawing of the Duo page, not a screenshot](../assets/concepts/duo-concept.svg)
+
 An owner of rights who wants a picture removed can open an issue; it will be taken down.
