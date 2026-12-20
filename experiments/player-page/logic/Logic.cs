@@ -1,9 +1,10 @@
 namespace TheFootballExecutive.PlayerPage;
 
 /// <summary>Hides things and gives every one back its own earlier value. Nothing stays hidden because another failed.</summary>
-public sealed class Cover<T, V>(Func<T, V> get, Action<T, V> set, V hidden) where T : class
+public sealed class Cover<T, V>(Func<T, V> get, Action<T, V> set, V hidden, Func<V, V, bool>? same = null) where T : class
 {
-    readonly List<(T Item, V Before)> kept = new();
+    readonly Func<V, V, bool> same = same ?? EqualityComparer<V>.Default.Equals;
+    List<(T Item, V Before)> kept = new();
     public bool Active => kept.Count > 0;
 
     public void Hide(IEnumerable<T> items)
@@ -11,24 +12,29 @@ public sealed class Cover<T, V>(Func<T, V> get, Action<T, V> set, V hidden) wher
         if (Active) return;
         try
         {
-            foreach (var item in items) { var before = get(item); kept.Add((item, before)); set(item, hidden); }
+            foreach (var item in items) { var before = get(item); set(item, hidden); kept.Add((item, before)); }
         }
         catch { Restore(); throw; }
     }
 
-    /// <summary>False when something could not be given back.</summary>
+    /// <summary>False when something is not as it was. That part is kept, so it can be tried again.</summary>
     public bool Restore()
     {
-        var all = true;
-        foreach (var (item, before) in kept) try { set(item, before); } catch { all = false; }
-        kept.Clear();
-        return all;
+        var left = new List<(T, V)>();
+        foreach (var (item, before) in kept)
+            try { set(item, before); if (!same(get(item), before)) left.Add((item, before)); } catch { left.Add((item, before)); }
+        kept = left;
+        return kept.Count == 0;
     }
+
+    /// <summary>Only for parts of a page that the game itself has thrown away.</summary>
+    public void Forget() => kept.Clear();
 }
 
 public static class PageRule
 {
-    public static bool MayStay(bool attached, bool samePage, bool samePlayer, bool busy) => attached && samePage && samePlayer && !busy;
+    /// <summary>whole: our view is still on the page and FM has not added or removed parts of it.</summary>
+    public static bool MayStay(bool attached, bool samePage, bool samePlayer, bool whole, bool busy) => attached && samePage && samePlayer && whole && !busy;
 
     /// <summary>Only FM's plain person is ever asked for values: asking an edit session crashes FM.</summary>
     public static bool IsPerson(string? type) => type != null && type.EndsWith(".PersonReference", StringComparison.Ordinal);
@@ -40,8 +46,6 @@ public static class Shown
     public const string NotKnown = "not known";
     public static string Count(string? raw) =>
         int.TryParse(raw?.Trim(), System.Globalization.NumberStyles.None, System.Globalization.CultureInfo.InvariantCulture, out var n) ? n.ToString(System.Globalization.CultureInfo.InvariantCulture) : NotKnown;
-    public static string Name(string? raw) =>
-        string.IsNullOrWhiteSpace(raw) || raw.StartsWith("FM.", StringComparison.Ordinal) || raw.StartsWith("SI.", StringComparison.Ordinal) ? NotKnown : raw.Trim();
 }
 
 /// <summary>Lets go of requests and values only when FM's queue can no longer reach them. Doing it at once crashes FM.</summary>

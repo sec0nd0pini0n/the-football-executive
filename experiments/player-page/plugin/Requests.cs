@@ -19,12 +19,15 @@ internal sealed class Requests
     /// <summary>A copy of ours: FM's own value may go away with its page.</summary>
     public TypedValue Copy(TypedValue v) { var c = TypedValue.CreateCopyFrom(v); owned.Add(c); return c; }
 
-    public void Ask(TypedValue person, string property, Action<string?> read)
+    /// <summary>Does something once FM's queue can no longer reach it.</summary>
+    public static void WhenSafe(Action action) => later.Add(Time.frameCount, action);
+
+    public void Ask(TypedValue person, string property, Action<TypedValue?> read)
     {
         if (!PageRule.IsPerson(person.DataType?.FullName)) throw new InvalidOperationException("not a plain person: not asked");
         Bindings.ValueChangedCallback callback = (Action<Bindings.Key, TypedValue>)((_, v) =>
         {
-            if (!released) Plugin.Try("value " + property, () => read(v == null || v.IsNull ? null : v.AsString()));
+            if (!released) Plugin.Try("value " + property, () => Plugin.Steps.Do("value " + property, () => read(v == null || v.IsNull ? null : v)));
         });
         asked.Add((BindingUtils.Request(bindings, person, property, bindings, callback), callback));
     }

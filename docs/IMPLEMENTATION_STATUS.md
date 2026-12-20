@@ -6,12 +6,12 @@ Updated 20 December 2026.
 |---|---|
 | Repository and documents | Done |
 | Technical study | Done from files and earlier logs, on FM 27.2.1 |
-| Proof of concept | Run once in the game on a Mac. The main idea works; a second short run is needed. [Results](../experiments/player-page/README.md) |
+| Proof of concept | Run once in the game on a Mac. The main idea works; the contract page and the way back are confirmed by the owner. Version 2 (name, portrait, measuring) is built and not run in the game yet. [Results](../experiments/player-page/README.md) |
 | Skin, components, screens | Not started |
 | Code in this repository | The commit check and the experiment in `experiments/player-page` |
 
 ## Next step
-After the owner's yes: correct the name, name the long frames, draw the face large, and run a second short test. Then Windows. The full player profile is not started before that.
+After the owner's yes: run Version 2 in the game. Then Windows. The full player profile is not started before that.
 
 ## Known gaps in the study
 - Layouts were read on an installation changed by another interface mod. Repeat on an unmodified one.
